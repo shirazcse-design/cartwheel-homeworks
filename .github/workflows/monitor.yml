@@ -1,0 +1,53 @@
+name: Homework 7 monitoring
+on:
+  schedule:
+    - cron: '17 16 * * *'
+  workflow_dispatch:
+    inputs:
+      execute_judges:
+        description: 'Execute paid judges within the separately approved configuration cap'
+        type: boolean
+        default: false
+permissions:
+  contents: read
+concurrency:
+  group: hw7-monitor
+  cancel-in-progress: false
+jobs:
+  monitor:
+    # Local Langfuse needs a dedicated self-hosted runner with network access.
+    # Leave disabled until the runner and recurring judge budget are approved.
+    if: github.event_name == 'workflow_dispatch' || vars.HW7_MONITOR_ENABLED == 'true'
+    runs-on: [self-hosted, hw7-monitor]
+    timeout-minutes: 30
+    env:
+      LANGFUSE_HOST: ${{ vars.LANGFUSE_HOST }}
+      LANGFUSE_PUBLIC_KEY: ${{ secrets.LANGFUSE_PUBLIC_KEY }}
+      LANGFUSE_SECRET_KEY: ${{ secrets.LANGFUSE_SECRET_KEY }}
+      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      DOCETL_HOME_DIR: ${{ runner.temp }}/hw7-docetl
+      MPLCONFIGDIR: ${{ runner.temp }}/hw7-matplotlib
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          lfs: true
+      - uses: astral-sh/setup-uv@v5
+      - run: uv sync --frozen
+      - name: Preview the previous 24 hours (no paid calls)
+        if: github.event_name == 'workflow_dispatch' && !inputs.execute_judges
+        run: uv run python -m monitoring.run --last-hours 24
+      - name: Monitor the previous 24 hours
+        if: github.event_name == 'schedule' || inputs.execute_judges
+        run: uv run python -m monitoring.run --last-hours 24 --scheduled --post-scores
+      - name: Upload monitoring outputs
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: hw7-monitor-${{ github.run_id }}
+          path: |
+            .monitoring/*-plan.json
+            .monitoring/*-scores.json
+            monitoring/history.jsonl
+            monitoring/prevalence.svg
+          include-hidden-files: true
+          if-no-files-found: warn

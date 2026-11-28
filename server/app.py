@@ -52,8 +52,14 @@ _tracer = trace.get_tracer("cartwheel.server")
 @asynccontextmanager
 async def lifespan(app: FastAPI) -> AsyncIterator[None]:
     load_env()
-    setup_tracing()  # no-op with a warning if LANGFUSE_PUBLIC_KEY is unset
-    yield
+    tracing_enabled = setup_tracing()  # no-op without Langfuse credentials
+    try:
+        yield
+    finally:
+        if tracing_enabled:
+            # Drain ended spans before the server process exits.
+            from langfuse import get_client
+            get_client().flush()
 
 
 app = FastAPI(title="Cartwheel support agent", lifespan=lifespan)
