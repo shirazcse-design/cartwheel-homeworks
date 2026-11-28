@@ -25,9 +25,12 @@ jobs:
       LANGFUSE_PUBLIC_KEY: ${{ secrets.LANGFUSE_PUBLIC_KEY }}
       LANGFUSE_SECRET_KEY: ${{ secrets.LANGFUSE_SECRET_KEY }}
       ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
-      DOCETL_HOME_DIR: ${{ runner.temp }}/hw7-docetl
-      MPLCONFIGDIR: ${{ runner.temp }}/hw7-matplotlib
     steps:
+      - name: Configure runtime directories
+        shell: bash
+        run: |
+          echo "DOCETL_HOME_DIR=$RUNNER_TEMP/hw7-docetl" >> "$GITHUB_ENV"
+          echo "MPLCONFIGDIR=$RUNNER_TEMP/hw7-matplotlib" >> "$GITHUB_ENV"
       - uses: actions/checkout@v4
         with:
           lfs: true
