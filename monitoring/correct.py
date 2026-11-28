@@ -55,5 +55,23 @@ def corrected_mode_prevalence(
             lengths, a value is not 0 or 1, a class is absent, the judge is
             missing a usable correction, or no bootstrap replicate is valid.
     """
-    ### YOUR CODE HERE (hw7)
-    raise NotImplementedError("hw7: implement corrected_mode_prevalence")
+    import numpy as np
+    from analysis.helpers.reporting import _estimate_prevalence
+    if (not len(sample_preds) or not len(test_labels) or len(test_labels) != len(test_preds)
+            or any(v not in (0, 1) for seq in (sample_preds, test_labels, test_preds) for v in seq)
+            or set(test_labels) != {0, 1} or not 0 < confidence < 1
+            or bootstrap_iterations < 1):
+        raise ValueError("nonempty binary samples, both test classes, and valid settings required")
+    labels, preds = np.asarray(test_labels), np.asarray(test_preds)
+    sensitivity = float(preds[labels == 1].mean())
+    specificity = float((1 - preds[labels == 0]).mean())
+    if sensitivity + specificity <= 1:
+        raise ValueError("judge has no usable prevalence correction")
+    corrected, low, high = _estimate_prevalence(test_labels, test_preds, sample_preds,
+        bootstrap_iterations=bootstrap_iterations, confidence_level=confidence, seed=seed)
+    if not all(np.isfinite(v) for v in (corrected, low, high)):
+        raise ValueError("no valid correction replicates")
+    return {"raw": round(float(np.mean(sample_preds)), 4), "corrected": round(corrected, 4),
+            "ci_low": round(low, 4), "ci_high": round(high, 4), "confidence": confidence,
+            "failure_sensitivity": round(sensitivity, 4), "pass_specificity": round(specificity, 4),
+            "n_sample": len(sample_preds)}

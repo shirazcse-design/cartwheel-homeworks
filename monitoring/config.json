@@ -1,0 +1,56 @@
+{
+  "judge_id": "unsupported_policy_claim-v3",
+  "judge_mode": "unsupported_policy_claim",
+  "judge_model": "claude-opus-4-6",
+  "model": "gpt-4o-mini",
+  "random_rate": 0.2,
+  "risk_groups": [
+    "policy_lookup"
+  ],
+  "threshold": 0.15,
+  "approval": {
+    "approved_by": "human",
+    "text": "I approve the reference judge and the 15% threshold.",
+    "approved_at": "2026-11-28T13:34:29.186799+00:00"
+  },
+  "before_period_status": "accepted: fresh complete instructor-approved replacement",
+  "schedule": {
+    "enabled": false,
+    "max_judge_calls": 0,
+    "status": "pending human approval of recurring paid-call scope and runner setup"
+  },
+  "instructor_exception": {
+    "human_report": "Instructor approved two fresh 50-scenario runs",
+    "reason": "Original HW3 conversation support-0040 was incomplete; do not combine retries."
+  },
+  "agent_batch_approval": {
+    "human_text": "yes approved",
+    "model": "gpt-4o-mini",
+    "conversations": 100,
+    "judge_calls": 0,
+    "scripted_user_turns": 162,
+    "approved_at": "2026-11-28T17:49:38.007111+00:00",
+    "approval_text": "yesx approved",
+    "attempt": 2
+  },
+  "candidate_periods": [
+    {
+      "label": "before",
+      "from": "2026-11-28T17:38:55.808023+00:00",
+      "to": "2026-11-28T17:44:23.231854+00:00"
+    }
+  ],
+  "periods": [
+    {
+      "label": "before",
+      "from": "2026-11-28T17:49:39.100525+00:00",
+      "to": "2026-11-28T17:55:02.799507+00:00"
+    },
+    {
+      "label": "after",
+      "from": "2026-11-28T17:55:15.025936+00:00",
+      "to": "2026-11-28T18:00:41.321435+00:00"
+    }
+  ],
+  "after_period_status": "accepted: fresh complete run"
+}
