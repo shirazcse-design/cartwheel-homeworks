@@ -51,6 +51,10 @@ After committing and pushing the HW7 files, dispatch a preview on that branch:
 gh workflow run monitor.yml --repo shirazcse-design/cartwheel-homeworks --ref codex/hw6-ci -f execute_judges=false
 ```
 
-A preview verifies fetching and sampling, but is not evidence of a completed paid monitor run. Paid execution requires an explicitly approved configuration cap and `execute_judges=true`. Scheduled events require the workflow to be on the default branch as well as `HW7_MONITOR_ENABLED=true`. An empty eligible window records zero counts and succeeds without judging. Nonempty windows exceeding the approved cap stop before judge calls. Workflow artifacts are uploaded even after failure and exclude raw trace exports and secrets.
+A preview verifies fetching and sampling, but is not evidence of a completed paid monitor run. Manual paid execution requires `execute_judges=true` and an exact `approved_judge_calls` input explicitly approved by the student for that dispatch. A mismatch stops before judging. This does not enable recurring execution; scheduled paid runs separately require an approved configuration cap. Scheduled events require the workflow to be on the default branch as well as `HW7_MONITOR_ENABLED=true`. An empty eligible window records zero counts and succeeds without judging. Nonempty windows exceeding the approved cap stop before judge calls. Workflow artifacts are uploaded even after failure and exclude raw trace exports and secrets.
 
 GitHub deployment, remote settings verification, and a successful complete manual monitoring run remain pending until verified. The final video (maximum five minutes) and final interpretation belong to the student.
+
+## One-time workflow approval
+
+The student approved one manual run with 50 new `claude-opus-4-6` judge calls and zero new agent runs. Recurring paid monitoring remains disabled. The workflow checks the current uncached call count against 50 before judging; success and actual usage remain pending execution. The successful no-call preview is [run 46184337767](https://github.com/shirazcse-design/cartwheel-homeworks/actions/runs/46184337767).
