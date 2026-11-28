@@ -3,6 +3,7 @@ from __future__ import annotations
 import argparse
 import hashlib
 import json
+import re
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from typing import Any
@@ -81,6 +82,7 @@ def run(config: dict, period: dict, *, rolling: bool = False, approved_calls: in
     from monitoring.chart import prevalence_chart
     output_dir = output_dir or ROOT / '.monitoring'
     output_dir.mkdir(parents=True, exist_ok=True)
+    file_label = re.sub(r'[^A-Za-z0-9._-]', '-', period['label'])
     expected = None if rolling else {json.loads(l)['id'] for l in
         (ROOT / 'scenarios/monitoring_scenarios.jsonl').read_text().splitlines() if l.strip()}
     if expected is not None and len(expected) != 50:
@@ -110,7 +112,7 @@ def run(config: dict, period: dict, *, rolling: bool = False, approved_calls: in
     missing = 0 if cache.exists() else len(plan['to_judge'])
     summary['uncached_judge_calls'] = missing
     print(json.dumps(summary, indent=2))
-    (output_dir / f"{period['label']}-plan.json").write_text(json.dumps(summary, indent=2)+'\n')
+    (output_dir / f"{file_label}-plan.json").write_text(json.dumps(summary, indent=2)+'\n')
     if scheduled and records:
         cap = config.get('schedule', {}).get('max_judge_calls', 0)
         if not config.get('schedule', {}).get('enabled') or missing > cap:
@@ -132,7 +134,7 @@ def run(config: dict, period: dict, *, rolling: bool = False, approved_calls: in
         summary.update(estimate)
         scores = build_score_records(config['judge_mode'], random, risk, estimate, period['label'])
         if post: summary['scores_written'] = post_scores(scores)
-        (output_dir / f"{period['label']}-scores.json").write_text(json.dumps(scores, indent=2)+'\n')
+        (output_dir / f"{file_label}-scores.json").write_text(json.dumps(scores, indent=2)+'\n')
         summary['threshold_exceeded'] = estimate['corrected'] > config['threshold']
     history_path = ROOT / 'monitoring/history.jsonl'
     history = [json.loads(l) for l in history_path.read_text().splitlines()] if history_path.exists() else []

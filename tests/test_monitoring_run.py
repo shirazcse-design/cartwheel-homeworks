@@ -47,8 +47,11 @@ def test_empty_scheduled_window_never_calls_judge(tmp_path, monkeypatch):
     monkeypatch.setattr(judges, 'judge_sample', forbidden)
     config = {'model': 'gpt-4o-mini', 'judge_id': 'reference', 'random_rate': .2,
               'risk_groups': ['policy_lookup'], 'threshold': .15}
-    result = module.run(config, {'label': 'empty', 'from': 'start', 'to': 'end'},
+    result = module.run(config, {'label': '2026-11-28T19:58:09Z', 'from': 'start', 'to': 'end'},
                         rolling=True, scheduled=True, output_dir=tmp_path / 'out')
+    assert result['label'] == '2026-11-28T19:58:09Z'
+    assert (tmp_path / 'out/2026-11-28T19-58-09Z-plan.json').exists()
+    assert not any(':' in p.name for p in (tmp_path / 'out').iterdir())
     assert result['judge_calls'] == 0
     assert result['conversation_count'] == 0
     assert (tmp_path / 'monitoring/history.jsonl').exists()
