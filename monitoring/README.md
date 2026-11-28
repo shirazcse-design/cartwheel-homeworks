@@ -53,8 +53,17 @@ gh workflow run monitor.yml --repo shirazcse-design/cartwheel-homeworks --ref co
 
 A preview verifies fetching and sampling, but is not evidence of a completed paid monitor run. Manual paid execution requires `execute_judges=true` and an exact `approved_judge_calls` input explicitly approved by the student for that dispatch. A mismatch stops before judging. This does not enable recurring execution; scheduled paid runs separately require an approved configuration cap. Scheduled events require the workflow to be on the default branch as well as `HW7_MONITOR_ENABLED=true`. An empty eligible window records zero counts and succeeds without judging. Nonempty windows exceeding the approved cap stop before judge calls. Workflow artifacts are uploaded even after failure and exclude raw trace exports and secrets.
 
-GitHub deployment, remote settings verification, and a successful complete manual monitoring run remain pending until verified. The final video (maximum five minutes) and final interpretation belong to the student.
+GitHub secrets and host were configured from the student Terminal. The full manual monitoring workflow succeeded on main: [run 46185974466](https://github.com/shirazcse-design/cartwheel-homeworks/actions/runs/46185974466). The student supplied the successful job output, including execution of the approved manual monitor and artifact upload. The scheduled step was skipped in this manual run; recurring paid monitoring remains disabled. The final video (maximum five minutes) and final interpretation belong to the student.
 
 ## One-time workflow approval
 
-The student approved one manual run with 50 new `claude-opus-4-6` judge calls and zero new agent runs. Recurring paid monitoring remains disabled. The workflow checks the current uncached call count against 50 before judging; success and actual usage remain pending execution. The successful no-call preview is [run 46184337767](https://github.com/shirazcse-design/cartwheel-homeworks/actions/runs/46184337767).
+The student approved one manual run with 50 new `claude-opus-4-6` judge calls and zero new agent runs. Recurring paid monitoring remains disabled. The workflow checks the current uncached call count against 50 before judging; the student reported successful execution in run 46185974466. Exact billed token usage has not been verified. The successful no-call preview is [run 46184337767](https://github.com/shirazcse-design/cartwheel-homeworks/actions/runs/46184337767).
+
+## Final workflow evidence
+
+- Full manual run: https://github.com/shirazcse-design/cartwheel-homeworks/actions/runs/46185974466
+- Result supplied by student: success, monitor duration 1 minute 23 seconds.
+- Approved manual execution and artifact upload: passed.
+- No new agent runs were requested. The dispatch approved exactly 50 new judge calls.
+- Daily schedule is present in the workflow, but automatic paid execution is disabled by `HW7_MONITOR_ENABLED=false` and the local schedule approval configuration. An automatic scheduled execution has not been demonstrated.
+- Node.js action-version deprecation annotation was a warning and did not fail the run.
