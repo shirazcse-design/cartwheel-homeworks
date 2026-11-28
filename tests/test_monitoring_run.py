@@ -73,3 +73,18 @@ def test_server_shutdown_flushes_tracing(monkeypatch):
             assert flushed == []
     asyncio.run(lifecycle())
     assert flushed == [True]
+
+
+def test_manual_approval_mismatch_stops_before_judging(tmp_path, monkeypatch):
+    import monitoring.run as module
+    import monitoring.run_judges as judges
+    monkeypatch.setattr(module, 'fetch_period', lambda *_: [trace()])
+    monkeypatch.setattr(judges, 'load_monitoring_judge', lambda _: {'prompt_hash': 'hash', 'model': 'frozen-model'})
+    def forbidden(*args, **kwargs):
+        pytest.fail('mismatched approval must not call judge')
+    monkeypatch.setattr(judges, 'judge_sample', forbidden)
+    config = {'model': 'gpt-4o-mini', 'judge_id': 'reference', 'random_rate': .2,
+              'risk_groups': ['policy_lookup'], 'threshold': .15}
+    with pytest.raises(ValueError, match='approval count 50 differs from uncached calls 1'):
+        module.run(config, {'label': 'manual', 'from': 'start', 'to': 'end'},
+                   rolling=True, approved_calls=50, output_dir=tmp_path)

@@ -5,9 +5,13 @@ on:
   workflow_dispatch:
     inputs:
       execute_judges:
-        description: 'Execute paid judges within the separately approved configuration cap'
+        description: 'Execute manually approved judge calls (requires exact count)'
         type: boolean
         default: false
+      approved_judge_calls:
+        description: 'Exact new judge-call count explicitly approved for this dispatch; zero previews only'
+        type: number
+        default: 0
 permissions:
   contents: read
 concurrency:
@@ -39,8 +43,19 @@ jobs:
       - name: Preview the previous 24 hours (no paid calls)
         if: github.event_name == 'workflow_dispatch' && !inputs.execute_judges
         run: uv run python -m monitoring.run --last-hours 24
-      - name: Monitor the previous 24 hours
-        if: github.event_name == 'schedule' || inputs.execute_judges
+      - name: Execute the one-time approved manual monitor
+        if: github.event_name == 'workflow_dispatch' && inputs.execute_judges
+        env:
+          APPROVED_JUDGE_CALLS: ${{ inputs.approved_judge_calls }}
+        shell: bash
+        run: |
+          if ! [[ "$APPROVED_JUDGE_CALLS" =~ ^[1-9][0-9]*$ ]]; then
+            echo "A positive, explicitly approved integer call count is required."
+            exit 1
+          fi
+          uv run python -m monitoring.run --last-hours 24 --approve-judge-calls "$APPROVED_JUDGE_CALLS" --post-scores
+      - name: Monitor the previous 24 hours on schedule
+        if: github.event_name == 'schedule'
         run: uv run python -m monitoring.run --last-hours 24 --scheduled --post-scores
       - name: Upload monitoring outputs
         if: always()
