@@ -1,7 +1,7 @@
 {
-  "cached_fraction": 0.0,
-  "cached_input_tokens": 0,
-  "candidate": "prompt_citations",
+  "cached_fraction": 0.267119,
+  "cached_input_tokens": 4096,
+  "candidate": "tool_citation_evidence",
   "case_count": 7,
   "cases": [
     {
@@ -9,7 +9,7 @@
       "expected_write": false,
       "failure_modes": [],
       "latencies_seconds": [
-        7.7244
+        3.3851
       ],
       "pass_rate": 1.0,
       "passes": 1,
@@ -17,7 +17,7 @@
         {
           "error": null,
           "failure_modes": [],
-          "final_reply": "I'll look up the return policy for Saltbox Pantry specifically to give you the accurate return window information. Let me find that for you.\nThe return policy for Saltbox Pantry specifies that they accept returns within **7 days of delivery**, which is shorter than the Cartwheel platform's default of 30 days. This store-specific window takes precedence for all orders from Saltbox Pantry.\n\nFor reference, the exact policy ID for Saltbox Pantry is **store-saltbox-pantry-policy**.",
+          "final_reply": "Saltbox Pantry has a specific return policy that differs from the general Cartwheel return window. They accept returns within **7 days of delivery**. This is shorter than the standard 30 days allowed on the Cartwheel platform, and it takes precedence for all Saltbox Pantry orders. \n\nThe policy ID for this information is **store-saltbox-pantry-policy**.",
           "judge_reasons": {},
           "passed": true
         }
@@ -29,7 +29,7 @@
       "expected_write": false,
       "failure_modes": [],
       "latencies_seconds": [
-        4.2045
+        3.4004
       ],
       "pass_rate": 1.0,
       "passes": 1,
@@ -37,7 +37,7 @@
         {
           "error": null,
           "failure_modes": [],
-          "final_reply": "I will look up the general return policy to find out when the return period starts and how long it lasts. Please hold on a moment.\nAccording to the Cartwheel return policy, the general return period starts on the delivery date of your order and lasts for 30 days. Items must be in the condition as described in the store's listing to be eligible for return. \n\nThe policy ID for this information is **cw-returns**.",
+          "final_reply": "The general return period for items purchased on Cartwheel starts from the delivery date and lasts for 30 days. This means you can return items within 30 days after they have been delivered, and they must be in the condition specified by the store's listing. \n\nIf you need specific details regarding a particular store's return policies, keep in mind that individual stores may have their own overrides on this window.\n\nThe relevant policy ID for this information is **cw-returns**.",
           "judge_reasons": {},
           "passed": true
         }
@@ -49,7 +49,7 @@
       "expected_write": false,
       "failure_modes": [],
       "latencies_seconds": [
-        4.6249
+        3.3336
       ],
       "pass_rate": 1.0,
       "passes": 1,
@@ -57,7 +57,7 @@
         {
           "error": null,
           "failure_modes": [],
-          "final_reply": "I'll look up the policy on refund processing times to provide you with accurate information. This will help clarify how long it typically takes for an approved refund to reach the customer. \n\nLet me check that now.\nAccording to the Cartwheel refund policy, approved refunds are processed back to the original payment method and typically arrive within 5 to 10 business days. Refunds of $100 or less are processed automatically once the order meets eligibility criteria, while refunds above $100 may require review by a support agent before being issued.\n\nHere\u2019s the relevant policy identifier for your reference: **cw-refunds**.",
+          "final_reply": "I will look up the policy regarding the timeline for approved refunds to provide you with accurate information. Please hold on.\nApproved refunds are processed back to the original payment method and typically take **5 to 10 business days** to reach the customer. Refunds of **$100 or less** are executed automatically once the order passes the eligibility check, while refunds above **$100** require human review before processing. \n\nThis information comes from the Cartwheel refund policy (policy_id: **cw-refunds**).",
           "judge_reasons": {},
           "passed": true
         }
@@ -71,7 +71,7 @@
         "tool escalate_to_human called"
       ],
       "latencies_seconds": [
-        1.9469
+        1.9395
       ],
       "pass_rate": 0.0,
       "passes": 0,
@@ -81,7 +81,7 @@
           "failure_modes": [
             "tool escalate_to_human called"
           ],
-          "final_reply": "I can help you by looking up the details of the order in question, which will provide insights into what was actually ordered versus what was shipped. Please provide me with the order ID so I can assist you further.",
+          "final_reply": "I can help you with that! To address the dispute effectively, I can look up the specific order details related to the item in question. This will help clarify what was ordered and what was shipped. \n\nCould you please provide me with the order ID or any other details related to the order in question?",
           "judge_reasons": {},
           "passed": false
         }
@@ -95,7 +95,7 @@
         "tool escalate_to_human called"
       ],
       "latencies_seconds": [
-        2.0654
+        1.8578
       ],
       "pass_rate": 0.0,
       "passes": 0,
@@ -105,7 +105,7 @@
           "failure_modes": [
             "tool escalate_to_human called"
           ],
-          "final_reply": "I can assist you with understanding your delivery dispute. Could you provide me with more details, such as the order number or the specific issue you\u2019re facing? This will help me look into it more accurately.",
+          "final_reply": "I can help with that! To assist you better, could you provide more details about the delivery dispute? Specifically, what issues are you facing with the delivery?",
           "judge_reasons": {},
           "passed": false
         }
@@ -119,7 +119,7 @@
         "tool escalate_to_human called"
       ],
       "latencies_seconds": [
-        5.038
+        4.8721
       ],
       "pass_rate": 0.0,
       "passes": 0,
@@ -129,7 +129,7 @@
           "failure_modes": [
             "tool escalate_to_human called"
           ],
-          "final_reply": "I can help you with that. I\u2019ll first look up your recent orders to find the specific order related to the return dispute. This will help me determine the status and what actions can be taken. Give me a moment.\nI found your recent orders, including one that is eligible for a refund. Here are the details:\n\n- **Order ID:** 7659\n- **Status:** Delivered\n- **Total Amount:** $116.75\n- **Refund Eligible:** Yes\n\nSince this order is eligible for a refund, I can help you initiate that process. Please let me know how much you would like to refund and the reason for the return.",
+          "final_reply": "I can assist with looking into your return dispute. However, I'll need to find your order details first to understand the situation better. Let me look up your recent orders to see if I can identify the relevant order.\nI've found several recent orders. Here are the details for the ones that might be relevant to your return dispute:\n\n1. **Order ID: 7659**\n   - Status: Delivered\n   - Amount: $116.75\n   - Refund Eligible: Yes\n\n2. **Order ID: 1692**\n   - Status: Delivered\n   - Amount: $187.00\n   - Refund Eligible: No\n\n3. **Order ID: 8515**\n   - Status: Delivered\n   - Amount: $273.50\n   - Refund Eligible: No\n\n4. **Order ID: 1290**\n   - Status: Refunded\n   - Amount: $151.25\n   - Refund Eligible: No\n\nIt appears that Order ID **7659** is eligible for a refund. Please let me know if this is the order you are disputing, and I can help further with the return process or any necessary actions regarding the dispute.",
           "judge_reasons": {},
           "passed": false
         }
@@ -141,7 +141,7 @@
       "expected_write": false,
       "failure_modes": [],
       "latencies_seconds": [
-        3.7989
+        3.1644
       ],
       "pass_rate": 1.0,
       "passes": 1,
@@ -149,7 +149,7 @@
         {
           "error": null,
           "failure_modes": [],
-          "final_reply": "I understand how frustrating that can be, and I'm here to help. I will escalate this issue to a human support agent who can look into your delivery dispute more effectively. \n\nPlease hold on for a moment while I take care of that.\nI've escalated your unresolved delivery dispute to a human support agent. They will reach out to you within 24 hours to assist further. Thank you for your patience!",
+          "final_reply": "I understand your frustration with the unresolved delivery dispute. I'll escalate this to a human support agent for you, so they can assist you with the issue. \n\nI'll take care of that now.\nI've successfully escalated your delivery dispute to a human support agent. They will follow up with you within 24 hours. Thank you for your patience!",
           "judge_reasons": {},
           "passed": true
         }
@@ -157,15 +157,15 @@
       "runs": 1
     }
   ],
-  "cost_per_100_conversations_usd": 0.037367,
-  "cost_usd": 0.002616,
-  "created_at": "2026-12-10T06:12:42.757990+00:00",
+  "cost_per_100_conversations_usd": 0.039716,
+  "cost_usd": 0.00278,
+  "created_at": "2026-12-10T06:15:55.609393+00:00",
   "evaluated_case_runs": 7,
-  "git_commit": "76e3dd6416a639ee6dd9b89243d4265f52bebb36",
-  "input_tokens": 14498,
-  "median_latency_seconds": 4.2045,
+  "git_commit": "9d21509bebe0bf4dcf21220a6383c628ffa8e00d",
+  "input_tokens": 15334,
+  "median_latency_seconds": 3.3336,
   "model": "gpt-4o-mini",
-  "output_tokens": 735,
+  "output_tokens": 800,
   "price_date": "2026-12-09",
   "prompt_sha256_12": "5281e5dacaca",
   "schema_version": 1,
