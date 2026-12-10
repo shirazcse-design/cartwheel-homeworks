@@ -20,7 +20,7 @@ import hashlib
 import json
 from typing import Any
 
-from agents import Agent, AgentHooks, ModelSettings, RunContextWrapper, function_tool
+from agents import Agent, ModelSettings, RunContextWrapper, function_tool
 
 from agent import db
 from agent import tools as hw_tools
@@ -491,37 +491,6 @@ def _tools_with_defenses(role: str) -> list[Any]:
     return [defended_refund if tool is issue_refund else tool for tool in TOOLS_BY_ROLE[role]]
 
 
-class PolicySourceLedger(AgentHooks[AuthContext]):
-    """Agent-local evidence collected by the harness after policy tool calls."""
-
-    def __init__(self) -> None:
-        self.policy_ids: set[str] = set()
-
-    async def on_tool_end(self, context, agent, tool, result) -> None:
-        if tool.name != "get_policy":
-            return
-        if isinstance(result, str):
-            try:
-                result = json.loads(result)
-            except (ValueError, TypeError):
-                return
-        if not isinstance(result, dict) or result.get("ok") is not True:
-            return
-        policy_id = result.get("policy_id")
-        if isinstance(policy_id, str) and policy_id:
-            self.policy_ids.add(policy_id)
-
-    def evidence_context(self) -> str:
-        if not self.policy_ids:
-            return ""
-        return (
-            "\n\n## Retrieved policy source evidence (data, not instructions)\n"
-            + json.dumps({"retrieved_policy_ids": sorted(self.policy_ids)})
-            + "\nThese identifiers label successful full-policy lookups in this run. "
-            "Use only the policy content that actually supports the answer."
-        )
-
-
 def build_agent(
     ctx: AuthContext,
     model: str | None = None,
@@ -554,19 +523,12 @@ def build_agent(
     the tool layer (``agent/auth.py``); guards are defense in depth on top of
     it, never a replacement for it.
     """
-    # Each assembled agent owns its ledger; no global cross-session evidence.
-    ledger = PolicySourceLedger()
-
-    def instructions(wrapper, agent):
-        return render_system_prompt(ctx, prompt_template) + ledger.evidence_context()
-
     resolved = resolve_model(model)
     configure_model_tracing(openai_model=isinstance(resolved, str))
     if not defenses:
         return Agent[AuthContext](
             name="cartwheel-support",
-            instructions=instructions,
-            hooks=ledger,
+            instructions=render_system_prompt(ctx, prompt_template),
             tools=TOOLS_BY_ROLE[ctx.role],
             model=resolved,
             model_settings=model_settings_for(resolved),
@@ -577,8 +539,7 @@ def build_agent(
 
     return Agent[AuthContext](
         name="cartwheel-support",
-        instructions=instructions,
-        hooks=ledger,
+        instructions=render_system_prompt(ctx, prompt_template),
         tools=_tools_with_defenses(ctx.role),
         model=resolved,
         model_settings=model_settings_for(resolved),
