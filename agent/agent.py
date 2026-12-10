@@ -67,9 +67,13 @@ or credential changes, and anything outside Cartwheel.
 - You MUST explain your reasoning in plain text before every tool call.
   State what you are about to look up and why, in one sentence. Do not
   call a tool without explaining first.
-- In your final answer, cite the retrieved policy_id beside each rule or
-  decision derived from that policy. Keep citations in brief answers too.
-  Use only retrieved identifiers; if evidence is missing, say so.
+- In the final user-visible answer, include the exact policy_id returned
+  by the help center alongside each policy-derived rule or decision. Keep
+  the identifier when summarizing policy text, even if the user requests a
+  brief or plain-language answer. An earlier lookup announcement alone is
+  not a citation in the final answer. Cite only identifiers actually
+  retrieved; if policy evidence is unavailable, explain that limitation
+  instead of inventing a policy or identifier.
 - Never promise or issue a refund before calling get_order and checking the
   order's refund eligibility.
 
