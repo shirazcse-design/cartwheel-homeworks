@@ -1,0 +1,34 @@
+{
+  "configurations": [
+    {
+      "configuration": 1,
+      "git_commit": "0ba6fc7e23ea0e3c1372736a9fdfb0d312945df7",
+      "model": "gpt-4.1-mini",
+      "name": "starting-version-model-1",
+      "parent": ""
+    },
+    {
+      "configuration": 2,
+      "git_commit": "0ba6fc7e23ea0e3c1372736a9fdfb0d312945df7",
+      "model": "claude-haiku-4-5",
+      "name": "starting-version-model-2",
+      "parent": ""
+    },
+    {
+      "configuration": 3,
+      "git_commit": "0ba6fc7e23ea0e3c1372736a9fdfb0d312945df7",
+      "model": "gpt-4o-mini",
+      "name": "starting-version-model-3",
+      "parent": ""
+    },
+    {
+      "configuration": 4,
+      "git_commit": "269b79c301f200578c37bc8da74e117d84d18883",
+      "model": "gpt-4o-mini",
+      "name": "final-version-model-3",
+      "parent": "starting-version-model-3"
+    }
+  ],
+  "created_at": "2026-12-10T15:05:11.756096+00:00",
+  "plan_sha256": "32906d9a5fed1914f3106ff945bab15eea012d18843fe7137e3e6286c40774ff"
+}
