@@ -1,5 +1,16 @@
 {
   "maximum_calls": 150,
-  "reservations": [],
-  "used_calls": 0
+  "reservations": [
+    {
+      "calls": 7,
+      "label": "loop_baseline",
+      "reserved_at": "2026-12-10T15:00:39.378853+00:00"
+    },
+    {
+      "calls": 7,
+      "label": "loop_citation_simplify",
+      "reserved_at": "2026-12-10T15:01:54.747225+00:00"
+    }
+  ],
+  "used_calls": 14
 }

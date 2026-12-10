@@ -1,0 +1,53 @@
+{
+  "status": "prepared; awaiting approval before any paid evaluation",
+  "method": "improve-loop",
+  "skill": ".agents/skills/improve-loop/SKILL.md",
+  "program": "optimize/program.md",
+  "model": "gpt-4o-mini",
+  "target": "missing_policy_citation",
+  "starting_configuration": "kept prompt improvement only; rejected tool and harness edits removed",
+  "development_cases": 7,
+  "runs_per_evaluation": 7,
+  "judge_calls_per_evaluation": 0,
+  "held_out_test_runs": 0,
+  "budget": {
+    "available_search_runs": 150,
+    "proposed_maximum_evaluated_case_runs": 35,
+    "maximum_evaluations": 5,
+    "maximum_judge_calls": 0,
+    "breakdown": "7 fresh baseline runs + up to 14 runs for two candidate evaluations + up to 14 confirmation runs if both candidates improve",
+    "accounting": "All baseline, candidate and confirmation evaluations use --search; only optimize.runner updates budget state."
+  },
+  "steps": [
+    {
+      "step": 1,
+      "candidate": "loop_baseline",
+      "action": "Evaluate the current kept prompt with --search, log the score as current best."
+    },
+    {
+      "step": 2,
+      "candidate": "loop_citation_simplify",
+      "action": "If development failure evidence supports it, make one small general prompt simplification clarifying that policy-derived claims include the retrieved source ID in the final answer. No case-specific identifiers or answers."
+    },
+    {
+      "step": 3,
+      "candidate": "loop_citation_followthrough",
+      "action": "Choose a second small prompt-only change from remaining development failures, if still justified. Do not invent a change merely to use the budget."
+    }
+  ],
+  "keep_rule": "Keep only if overall score strictly improves and write_pass_5 does not drop. Here write_pass_5 is not applicable. A promising change receives one confirmation evaluation before keeping; if confirmation does not sustain improvement over the last kept baseline, revert. Record every result and uncertainty.",
+  "stopping_rules": [
+    "At most two proposed changes in this approved batch.",
+    "Stop after two consecutive non-improving changes, a perfect development score, no justified target-related change, or the 35-run batch limit.",
+    "Do not spend the remaining search allowance without another approval."
+  ],
+  "boundaries": [
+    "Do not run or inspect held-out test results.",
+    "Do not edit eval_cases, tests, frozen judges or optimize/state manually.",
+    "Do not weaken permissions or change grading, models, seed, timeout or sample size.",
+    "Edit one allowed agent file and one layer per attempt. Preserve human final selection."
+  ],
+  "evaluation_command": ".venv/bin/python -m optimize.runner --split development --candidate <name> --search",
+  "log_file": "optimize/results/improve-loop.jsonl",
+  "caveat": "Citation cases already passed 3/3 with the kept prompt. Additional gains are not guaranteed. Small-sample variation was observed in the baseline."
+}

@@ -1,0 +1,34 @@
+{
+  "method": "improve-loop",
+  "status": "stopped early",
+  "starting_score": 0.571429,
+  "best_score": 0.571429,
+  "evaluated_case_runs_used": 14,
+  "approved_batch_limit": 35,
+  "remaining_search_allowance": 136,
+  "judge_calls": 0,
+  "held_out_test_runs": 0,
+  "candidates_evaluated": 1,
+  "automated_changes_kept": [],
+  "current_agent": "Accepted manual prompt improvement only",
+  "stop_reason": "No remaining target-related failures to justify a second change. Citation coverage was 3/3 in both loop evaluations. Remaining failures concern dispute escalation, a different target.",
+  "failures_remaining": [
+    "missed_dispute_escalation on development cases e-006, e-007 and e-008"
+  ],
+  "budget_verification": {
+    "maximum_calls": 150,
+    "reservations": [
+      {
+        "calls": 7,
+        "label": "loop_baseline",
+        "reserved_at": "2026-12-10T15:00:39.378853+00:00"
+      },
+      {
+        "calls": 7,
+        "label": "loop_citation_simplify",
+        "reserved_at": "2026-12-10T15:01:54.747225+00:00"
+      }
+    ],
+    "used_calls": 14
+  }
+}
