@@ -1,0 +1,10 @@
+{
+  "note": "Student independently repeated the unchanged starting baseline after the first starting version was already saved. Preserve both observations; do not select the better run retrospectively or replace starting_version.json.",
+  "first_result": "development-starting-gpt-4o-mini-20261209-220153.json",
+  "first_score": 0.571429,
+  "repeat_result": "development-starting-gpt-4o-mini-20261209-220436.json",
+  "repeat_score": 0.428571,
+  "same_prompt_sha256_12": "d49b2f62900a",
+  "canonical_baseline": "First run referenced by optimize/state/starting_version.json",
+  "interpretation": "One-case variation between two seven-case development evaluations; improvements should be interpreted cautiously."
+}

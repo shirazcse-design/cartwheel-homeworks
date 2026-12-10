@@ -1,0 +1,15 @@
+{
+  "candidate": "accepted manual prompt-only improvement",
+  "human_decision": "yes approved as final candidate",
+  "changed_layers": [
+    "prompt"
+  ],
+  "selected_methods": [
+    "manual"
+  ],
+  "selection_reason": "Human selected the general final-answer citation instruction. It passed all three development citation cases; tool, harness and automated candidate changes did not improve the score and were reverted. Overall score remains uncertain on the small development set.",
+  "verification": "agent/agent.py matches accepted prompt commit 76e3dd6 exactly",
+  "final_development_evaluation": "completed: 7 gpt-4o-mini runs, score 0.571429, zero judge calls",
+  "held_out_test_results_seen": false,
+  "final_version_record": "optimize/state/final_version.json"
+}

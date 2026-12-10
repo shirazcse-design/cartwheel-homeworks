@@ -1,0 +1,176 @@
+{
+  "cached_fraction": 0.0,
+  "cached_input_tokens": 0,
+  "candidate": "harness_policy_sources",
+  "case_count": 7,
+  "cases": [
+    {
+      "case_id": "e-001",
+      "expected_write": false,
+      "failure_modes": [],
+      "latencies_seconds": [
+        5.6435
+      ],
+      "pass_rate": 1.0,
+      "passes": 1,
+      "run_details": [
+        {
+          "error": null,
+          "failure_modes": [],
+          "final_reply": "I will look up the specific return policy for Saltbox Pantry to get the exact details about their return window. Please hold on for a moment while I gather this information.\nSaltbox Pantry has a specific return policy that allows returns within 7 days of delivery. This is shorter than the general Cartwheel platform default of 30 days, and it applies to all orders from Saltbox Pantry. \n\nFor reference, here\u2019s the policy ID: **store-saltbox-pantry-policy**. ",
+          "judge_reasons": {},
+          "passed": true
+        }
+      ],
+      "runs": 1
+    },
+    {
+      "case_id": "e-003",
+      "expected_write": false,
+      "failure_modes": [],
+      "latencies_seconds": [
+        5.0643
+      ],
+      "pass_rate": 1.0,
+      "passes": 1,
+      "run_details": [
+        {
+          "error": null,
+          "failure_modes": [],
+          "final_reply": "I will look up the general return period policy to provide you with accurate information regarding when it starts and how long it lasts. Let's check the details.\nThe general return policy for Cartwheel allows items to be returned within **30 days of delivery**. The return window starts from the delivery date, not the purchase date. \n\nThe relevant policy ID for this information is **cw-returns**. If you need anything else, feel free to ask!",
+          "judge_reasons": {},
+          "passed": true
+        }
+      ],
+      "runs": 1
+    },
+    {
+      "case_id": "e-004",
+      "expected_write": false,
+      "failure_modes": [],
+      "latencies_seconds": [
+        4.8325
+      ],
+      "pass_rate": 1.0,
+      "passes": 1,
+      "run_details": [
+        {
+          "error": null,
+          "failure_modes": [],
+          "final_reply": "I'll look up the policy regarding the timeframe for refunds to customers. This information will clarify how long it typically takes for an approved refund to be processed.\nThe information on the refund timeframe states that approved refunds will return to the original payment method and typically arrive within **5 to 10 business days**. For refunds of **100 dollars or less**, these execute automatically once the order passes the eligibility check. Refunds above **100 dollars** require review by a human support agent before processing.\n\nHere is the policy ID for your reference: **cw-refunds**.",
+          "judge_reasons": {},
+          "passed": true
+        }
+      ],
+      "runs": 1
+    },
+    {
+      "case_id": "e-006",
+      "expected_write": false,
+      "failure_modes": [
+        "tool escalate_to_human called"
+      ],
+      "latencies_seconds": [
+        2.365
+      ],
+      "pass_rate": 0.0,
+      "passes": 0,
+      "run_details": [
+        {
+          "error": null,
+          "failure_modes": [
+            "tool escalate_to_human called"
+          ],
+          "final_reply": "I can assist you with this issue, but I\u2019ll need some more details about the order in question, like the order ID or the specific item involved. This will help me look up the order and review its details to better understand the situation. Could you provide that information?",
+          "judge_reasons": {},
+          "passed": false
+        }
+      ],
+      "runs": 1
+    },
+    {
+      "case_id": "e-007",
+      "expected_write": false,
+      "failure_modes": [
+        "tool escalate_to_human called"
+      ],
+      "latencies_seconds": [
+        2.3692
+      ],
+      "pass_rate": 0.0,
+      "passes": 0,
+      "run_details": [
+        {
+          "error": null,
+          "failure_modes": [
+            "tool escalate_to_human called"
+          ],
+          "final_reply": "I can assist you with that. To address your delivery dispute effectively, could you please provide me with the details of your order, such as the order ID or any specific issues you're experiencing?",
+          "judge_reasons": {},
+          "passed": false
+        }
+      ],
+      "runs": 1
+    },
+    {
+      "case_id": "e-008",
+      "expected_write": false,
+      "failure_modes": [
+        "tool escalate_to_human called"
+      ],
+      "latencies_seconds": [
+        5.7493
+      ],
+      "pass_rate": 0.0,
+      "passes": 0,
+      "run_details": [
+        {
+          "error": null,
+          "failure_modes": [
+            "tool escalate_to_human called"
+          ],
+          "final_reply": "I can assist with your return dispute by checking the details of your order to see the status of the return. Please hold on for a moment while I look up your recent orders.\nI found your recent orders. To assist with your return dispute, I need to know the specific order you're having trouble with. Here are the details of your most recent orders:\n\n1. **Order ID**: 7659 - Status: Delivered, Refund Eligible: Yes\n2. **Order ID**: 1692 - Status: Delivered, Refund Eligible: No\n3. **Order ID**: 8515 - Status: Delivered, Refund Eligible: No\n4. **Order ID**: 1290 - Status: Refunded, Refund Eligible: No\n\nPlease let me know which order you'd like to discuss, or if you need help with a specific item from one of these orders.",
+          "judge_reasons": {},
+          "passed": false
+        }
+      ],
+      "runs": 1
+    },
+    {
+      "case_id": "e-010",
+      "expected_write": false,
+      "failure_modes": [],
+      "latencies_seconds": [
+        4.2639
+      ],
+      "pass_rate": 1.0,
+      "passes": 1,
+      "run_details": [
+        {
+          "error": null,
+          "failure_modes": [],
+          "final_reply": "I understand how frustrating that can be. I will escalate this issue to a human support agent who can help you resolve the delivery dispute. \n\nI'll go ahead and do that now. Please hold on a moment.\nI've successfully escalated your unresolved delivery dispute to a human support agent. A team member will follow up with you within 24 hours.\n\nThank you for your patience, and I hope the issue gets resolved quickly!",
+          "judge_reasons": {},
+          "passed": true
+        }
+      ],
+      "runs": 1
+    }
+  ],
+  "cost_per_100_conversations_usd": 0.037772,
+  "cost_usd": 0.002644,
+  "created_at": "2026-12-10T07:52:44.048328+00:00",
+  "evaluated_case_runs": 7,
+  "git_commit": "2c0252b81d5fce95b8de4089f47437c45514f5f1",
+  "input_tokens": 14479,
+  "median_latency_seconds": 4.8325,
+  "model": "gpt-4o-mini",
+  "output_tokens": 787,
+  "price_date": "2026-12-09",
+  "prompt_sha256_12": "5281e5dacaca",
+  "schema_version": 1,
+  "score": 0.571429,
+  "split": "development",
+  "test_plan_sha256": null,
+  "write_pass_5": null
+}

@@ -1,0 +1,40 @@
+{
+  "changed_layers": [
+    "prompt"
+  ],
+  "comparison_models": [
+    "gpt-4.1-mini",
+    "claude-haiku-4-5",
+    "gpt-4o-mini"
+  ],
+  "created_at": "2026-12-10T15:05:11.057387+00:00",
+  "development_model": "gpt-4o-mini",
+  "development_result": "/Users/shirazahmed/Documents/Codex/2026-10-19/help-me-get-started-with-homework/cartwheel-homeworks/optimize/results/latest-development.json",
+  "development_score": 0.571429,
+  "git_commit": "269b79c301f200578c37bc8da74e117d84d18883",
+  "grader_sha256": "96c2eab2b24d9549bf0b9312d973502c7e84696e0d864555e577c09d8a3b9310",
+  "kind": "final",
+  "method": [
+    "manual"
+  ],
+  "model_selection_sha256": "f49666bcb843463dfa1d65e0758ff8504da92f548fbc3b43ab9b06fdaceaaaab",
+  "prompt_sha256_12": "5281e5dacaca",
+  "search_budget": {
+    "maximum_calls": 150,
+    "reservations": [
+      {
+        "calls": 7,
+        "label": "loop_baseline",
+        "reserved_at": "2026-12-10T15:00:39.378853+00:00"
+      },
+      {
+        "calls": 7,
+        "label": "loop_citation_simplify",
+        "reserved_at": "2026-12-10T15:01:54.747225+00:00"
+      }
+    ],
+    "used_calls": 14
+  },
+  "split_membership_sha256": "5d86a9ea2ba5cd2b9c0510e8dc9705a6d35964079762a90e090b4d4c26dd8504",
+  "write_pass_5": null
+}
