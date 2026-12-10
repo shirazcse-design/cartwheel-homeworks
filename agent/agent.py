@@ -355,11 +355,7 @@ def _call(
 def search_help_center(
     wrapper: RunContextWrapper[AuthContext], query: str
 ) -> dict[str, Any]:
-    """Search Cartwheel help-center policies, returning policy_id and a snippet
-    for each match. The policy_id is the source identifier to cite when using
-    that policy in an answer. Snippets can be incomplete; use get_policy for
-    the full text before relying on details not established by the snippet.
-    """
+    """Search Cartwheel's help-center policy docs. Returns top matches with policy ids."""
     return _call(wrapper, search_help_center_logic, query)
 
 
@@ -396,10 +392,7 @@ def escalate_to_human(
 
 @function_tool
 def get_policy(wrapper: RunContextWrapper[AuthContext], policy_id: str) -> dict[str, Any]:
-    """Fetch a policy's full text by its exact policy_id. A successful result
-    contains the source policy_id and body. Preserve that source identifier
-    when explaining rules from the body; do not substitute a different ID.
-    """
+    """Fetch the full text of one policy doc by its exact policy id."""
     return _call(wrapper, hw_tools.get_policy, policy_id)
 
 
