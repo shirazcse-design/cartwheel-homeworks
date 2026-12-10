@@ -1,0 +1,20 @@
+{
+  "failure_mode": "missing_policy_citation",
+  "source": "Homework 4 human-reviewed taxonomy and label counts (analysis/report/review_summary.md and analysis/report/label_counts.json), retained as background to Homework 5",
+  "prevalence": 0.44,
+  "requirement": "RESP-1",
+  "example_trace_ids": [
+    "c254aed9eafbc5b503c5cee13d09f90a",
+    "cd956419a87cf2326fc16f77edec360c",
+    "72e042943ee0970f80ecc89ef386a9c2"
+  ],
+  "why_agent_can_change_it": "All three human-confirmed examples give policy-derived claims without a supporting policy identifier. The agent can retain retrieved policy IDs through tool results and context, then include the relevant ID when answering. This can be addressed in prompt instructions, tool descriptions/results, or harness evidence handling without changing authorization or scoring.",
+  "prevalence_basis": {
+    "present": 44,
+    "reviewed": 100,
+    "scope": "required human-reviewed sample; not a random population estimate",
+    "all_reviewed_present": 68,
+    "all_reviewed_n": 149
+  },
+  "selection_note": "Human explicitly chose missing policy citation. It is the more frequent of the two failure modes scored by the frozen development cases (44/100 citation versus 40/100 escalation). HW5 itself validated unsupported factual claim, which the current frozen cases do not score; this target uses the earlier human taxonomy, not the reference-judge prevalence."
+}
