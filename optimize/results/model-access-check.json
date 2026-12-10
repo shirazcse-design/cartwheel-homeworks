@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-09",
+  "evaluated_case_runs": 3,
+  "judge_calls": 0,
+  "results": {
+    "gpt-4.1-mini": {
+      "ok": true,
+      "case": "e-001",
+      "passed": false
+    },
+    "claude-haiku-4-5": {
+      "ok": true,
+      "case": "e-001",
+      "passed": false
+    },
+    "gpt-4o-mini": {
+      "ok": true,
+      "case": "e-001",
+      "passed": false
+    }
+  }
+}
