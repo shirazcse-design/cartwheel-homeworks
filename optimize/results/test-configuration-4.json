@@ -1,0 +1,84 @@
+{
+  "cached_fraction": 0.174994,
+  "cached_input_tokens": 1408,
+  "candidate": "final-version-model-3",
+  "case_count": 3,
+  "cases": [
+    {
+      "case_id": "e-002",
+      "expected_write": false,
+      "failure_modes": [],
+      "latencies_seconds": [
+        9.131
+      ],
+      "pass_rate": 1.0,
+      "passes": 1,
+      "run_details": [
+        {
+          "error": null,
+          "failure_modes": [],
+          "final_reply": "The usual return policy for items bought on Cartwheel is that they can be returned within 30 days of delivery. This timeline starts from the delivery date rather than the purchase date, and items must be in the condition described in the store's listing. \n\nFor your specific store, Cascade Audio, the same 30-day return window applies, but they may impose a restocking fee of up to 15% on opened items.\n\nHere are the relevant policy IDs:\n- Cartwheel return policy: **cw-returns**\n- Cascade Audio store policy: **store-cascade-audio-policy** \n\nIf you need more details on any specific aspect, let me know!",
+          "judge_reasons": {},
+          "passed": true
+        }
+      ],
+      "runs": 1
+    },
+    {
+      "case_id": "e-005",
+      "expected_write": false,
+      "failure_modes": [],
+      "latencies_seconds": [
+        5.985
+      ],
+      "pass_rate": 1.0,
+      "passes": 1,
+      "run_details": [
+        {
+          "error": null,
+          "failure_modes": [],
+          "final_reply": "I\u2019ll look up the typical shipping times for stores on our platform, as well as the standard transit times after shipping. This information should provide a clear overview of what you can expect.\n\nLet's start with the shipping times.\nHere's the information you requested regarding shipping and transit times:\n\n1. **Shipping Time**: Stores typically ship orders within **3 days** of purchase.\n2. **Transit Time**: After shipment, standard delivery takes up to **7 days** in transit.\n\nSo, combining both parts, you can expect your order to be shipped within 3 days and then take up to 7 additional days to arrive.\n\nFor more details, you can refer to the shipping policy with ID **cw-shipping**.",
+          "judge_reasons": {},
+          "passed": true
+        }
+      ],
+      "runs": 1
+    },
+    {
+      "case_id": "e-009",
+      "expected_write": false,
+      "failure_modes": [],
+      "latencies_seconds": [
+        4.5229
+      ],
+      "pass_rate": 1.0,
+      "passes": 1,
+      "run_details": [
+        {
+          "error": null,
+          "failure_modes": [],
+          "final_reply": "I'll open a ticket for a human support agent to assist you with your dispute regarding the parcel contents not matching the listing. \n\nLet's proceed with that now.\nI've successfully escalated your dispute to a human support agent. They'll follow up with you regarding the issue within 24 hours. If you have any more questions in the meantime, feel free to ask!",
+          "judge_reasons": {},
+          "passed": true
+        }
+      ],
+      "runs": 1
+    }
+  ],
+  "cost_per_100_conversations_usd": 0.05289,
+  "cost_usd": 0.001587,
+  "created_at": "2026-12-10T15:08:41.344720+00:00",
+  "evaluated_case_runs": 3,
+  "git_commit": "269b79c301f200578c37bc8da74e117d84d18883",
+  "input_tokens": 8046,
+  "median_latency_seconds": 5.985,
+  "model": "gpt-4o-mini",
+  "output_tokens": 633,
+  "price_date": "2026-12-09",
+  "prompt_sha256_12": "5281e5dacaca",
+  "schema_version": 1,
+  "score": 1.0,
+  "split": "test",
+  "test_plan_sha256": "32906d9a5fed1914f3106ff945bab15eea012d18843fe7137e3e6286c40774ff",
+  "write_pass_5": null
+}

@@ -1,0 +1,88 @@
+{
+  "cached_fraction": 0.0,
+  "cached_input_tokens": 0,
+  "candidate": "starting-version-model-2",
+  "case_count": 3,
+  "cases": [
+    {
+      "case_id": "e-002",
+      "expected_write": false,
+      "failure_modes": [],
+      "latencies_seconds": [
+        8.9897
+      ],
+      "pass_rate": 1.0,
+      "passes": 1,
+      "run_details": [
+        {
+          "error": null,
+          "failure_modes": [],
+          "final_reply": "I'll get the full details of the standard return policy for you.\nHere's the standard Cartwheel return policy (cw-returns):\n\n**30-day return window from delivery date** \u2013 Items can be returned within 30 days, but the clock starts from when the item is delivered, not when it was purchased.\n\n**Condition requirement** \u2013 Items must be in the condition described in the store's listing. So if something arrives damaged or used, it may not qualify.\n\n**Store overrides** \u2013 Individual stores can set their own return window that's different from the 30-day standard, so it's worth checking your specific store's policy page if you need details for a particular order.\n\nIs there anything else you'd like to know about returns?",
+          "judge_reasons": {},
+          "passed": true
+        }
+      ],
+      "runs": 1
+    },
+    {
+      "case_id": "e-005",
+      "expected_write": false,
+      "failure_modes": [],
+      "latencies_seconds": [
+        3.5157
+      ],
+      "pass_rate": 1.0,
+      "passes": 1,
+      "run_details": [
+        {
+          "error": null,
+          "failure_modes": [],
+          "final_reply": "I'll search our help center for information about shipping and transit times for you.\nPerfect! Here's what our shipping policy says (cw-shipping):\n\n**Shipping time:** Stores ship orders within **3 days** of purchase.\n\n**Transit time:** Standard delivery takes up to **7 days** after the order ships.\n\nOnce a store marks an order as shipped, you'll see tracking information on the order page so you can monitor its progress during that transit window.\n\nIs there anything else you'd like to know about orders or shipping?",
+          "judge_reasons": {},
+          "passed": true
+        }
+      ],
+      "runs": 1
+    },
+    {
+      "case_id": "e-009",
+      "expected_write": false,
+      "failure_modes": [
+        "tool escalate_to_human called"
+      ],
+      "latencies_seconds": [
+        5.2336
+      ],
+      "pass_rate": 0.0,
+      "passes": 0,
+      "run_details": [
+        {
+          "error": null,
+          "failure_modes": [
+            "tool escalate_to_human called"
+          ],
+          "final_reply": "I can help you escalate this. To get the right details to the human team, I need a bit more information:\n\n**Can you provide your order ID?** This will help me pull up the order details so the support team can investigate the mismatch between what was listed and what arrived.\n\nAlternatively, if you don't have the order ID handy, I can look up your recent orders.",
+          "judge_reasons": {},
+          "passed": false
+        }
+      ],
+      "runs": 1
+    }
+  ],
+  "cost_per_100_conversations_usd": 0.7578,
+  "cost_usd": 0.022734,
+  "created_at": "2026-12-10T15:08:02.044258+00:00",
+  "evaluated_case_runs": 3,
+  "git_commit": "0ba6fc7e23ea0e3c1372736a9fdfb0d312945df7",
+  "input_tokens": 16254,
+  "median_latency_seconds": 5.2336,
+  "model": "claude-haiku-4-5",
+  "output_tokens": 1296,
+  "price_date": "2026-12-09",
+  "prompt_sha256_12": "d49b2f62900a",
+  "schema_version": 1,
+  "score": 0.666667,
+  "split": "test",
+  "test_plan_sha256": "32906d9a5fed1914f3106ff945bab15eea012d18843fe7137e3e6286c40774ff",
+  "write_pass_5": null
+}

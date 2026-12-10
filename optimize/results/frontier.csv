@@ -1,0 +1,5 @@
+configuration,name,parent,git_commit,model,score,write_pass_5,cost_per_100_conversations_usd,median_latency_seconds,dominated
+1,starting-version-model-1,,0ba6fc7e23ea0e3c1372736a9fdfb0d312945df7,gpt-4.1-mini,0.333333,,0.1072,4.1586,True
+2,starting-version-model-2,,0ba6fc7e23ea0e3c1372736a9fdfb0d312945df7,claude-haiku-4-5,0.666667,,0.7578,5.2336,True
+3,starting-version-model-3,,0ba6fc7e23ea0e3c1372736a9fdfb0d312945df7,gpt-4o-mini,0.333333,,0.047755,4.5693,False
+4,final-version-model-3,starting-version-model-3,269b79c301f200578c37bc8da74e117d84d18883,gpt-4o-mini,1.0,,0.05289,5.985,False
