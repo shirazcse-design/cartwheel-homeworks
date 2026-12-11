@@ -35,8 +35,10 @@
       "after": 3.9577
     }
   },
-  "human_decision": "pending",
+  "human_decision": "keep",
   "paid_development_runs": 14,
   "judge_calls": 0,
-  "held_out_test_runs": 0
+  "held_out_test_runs": 0,
+  "human_approval": "yes, in response to keeping reordered prompt",
+  "decision_reason": "Same wording, longer stable prefix, observed cached fraction increased and development score did not drop. Total cost increased; no cost-saving claim."
 }
