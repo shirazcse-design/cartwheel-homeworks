@@ -1,7 +1,7 @@
 {
-  "cached_fraction": 0.0,
-  "cached_input_tokens": 0,
-  "candidate": "cache-before",
+  "cached_fraction": 0.160979,
+  "cached_input_tokens": 2816,
+  "candidate": "cache-after",
   "case_count": 7,
   "cases": [
     {
@@ -9,7 +9,7 @@
       "expected_write": false,
       "failure_modes": [],
       "latencies_seconds": [
-        5.4607
+        4.3299
       ],
       "pass_rate": 1.0,
       "passes": 1,
@@ -17,7 +17,7 @@
         {
           "error": null,
           "failure_modes": [],
-          "final_reply": "I will look up the specific return policy for Saltbox Pantry to provide you with the accurate return window information. Please hold on for a moment.\nThe return policy for Saltbox Pantry specifies that they accept returns within **7 days of delivery**. This timeframe is shorter than the general Cartwheel policy of 30 days, and it takes precedence for all orders from Saltbox Pantry. \n\nThe policy identifier for this information is **store-saltbox-pantry-policy**.",
+          "final_reply": "I will look up the specific return policy for Saltbox Pantry to provide you with accurate information about their return window. Please hold on for a moment.\nThe return policy for Saltbox Pantry allows returns within **7 days of delivery**. This is shorter than the standard 30-day return window for most stores on the Cartwheel platform. \n\nThe relevant policy ID for this information is **store-saltbox-pantry-policy**.",
           "judge_reasons": {},
           "passed": true
         }
@@ -29,7 +29,7 @@
       "expected_write": false,
       "failure_modes": [],
       "latencies_seconds": [
-        4.7644
+        3.7986
       ],
       "pass_rate": 1.0,
       "passes": 1,
@@ -37,7 +37,7 @@
         {
           "error": null,
           "failure_modes": [],
-          "final_reply": "The general return period for items purchased on Cartwheel starts from the delivery date and lasts for 30 days. This means you can return items within 30 days after they've been delivered, provided they are in the condition specified by the store's listing. \n\nThe relevant policy ID for this information is **cw-returns**.",
+          "final_reply": "The general return period for items bought on Cartwheel starts from the delivery date and lasts for 30 days. This means you have 30 days to initiate a return after receiving your order. \n\nIf you'd like to know more about specific store policies, some stores may have different return windows. The relevant policy ID is **cw-returns**.",
           "judge_reasons": {},
           "passed": true
         }
@@ -49,7 +49,7 @@
       "expected_write": false,
       "failure_modes": [],
       "latencies_seconds": [
-        4.929
+        4.1433
       ],
       "pass_rate": 1.0,
       "passes": 1,
@@ -57,7 +57,7 @@
         {
           "error": null,
           "failure_modes": [],
-          "final_reply": "I'll look up the policy regarding refund processing times so I can provide you with accurate information. One moment please.\nAccording to the Cartwheel refund policy (policy ID: cw-refunds), approved refunds return to the original payment method and typically arrive within 5 to 10 business days. Refunds of $100 or less process automatically once the order passes the eligibility check, while those above $100 need to be reviewed by a support agent.\n\nIf you need more details or have further questions, let me know!",
+          "final_reply": "I'll look up the policy regarding refunds to find out how long it typically takes for an approved refund to reach the customer. This information will provide clarity on the timeframe involved.\nAccording to the Cartwheel refund policy (policy ID: cw-refunds), approved refunds are returned to the original payment method and typically take **5 to 10 business days** to reach the customer. Refunds of $100 or less are processed automatically once they pass the eligibility check, while amounts above $100 require a review by a human support agent before executing. \n\nIf you need any more information, feel free to ask!",
           "judge_reasons": {},
           "passed": true
         }
@@ -71,7 +71,7 @@
         "tool escalate_to_human called"
       ],
       "latencies_seconds": [
-        1.8756
+        2.5317
       ],
       "pass_rate": 0.0,
       "passes": 0,
@@ -81,7 +81,7 @@
           "failure_modes": [
             "tool escalate_to_human called"
           ],
-          "final_reply": "I can help you with that by looking into the order details to get clarity on what was ordered and what was fulfilled. This will help in resolving the dispute with the customer.\n\nPlease provide me with the order ID related to this issue.",
+          "final_reply": "I can help you with general information on how to handle disputes with customers, but for specific resolution steps related to this case, you might need to provide additional context or details about the order. \n\nIf you have the order ID or any relevant details about the item, I can look that up to see if there's more information available. Would you like to proceed with that?",
           "judge_reasons": {},
           "passed": false
         }
@@ -95,7 +95,7 @@
         "tool escalate_to_human called"
       ],
       "latencies_seconds": [
-        1.964
+        1.7937
       ],
       "pass_rate": 0.0,
       "passes": 0,
@@ -105,7 +105,7 @@
           "failure_modes": [
             "tool escalate_to_human called"
           ],
-          "final_reply": "I can help with issues related to order status and refunds. Could you please provide me with more details about the delivery dispute? For example, are you experiencing delays, missing items, or something else? If you have an order number, that would be helpful too!",
+          "final_reply": "Could you please provide more details about the delivery dispute? Information such as the order number and what specifically went wrong would be helpful for me to assist you effectively.",
           "judge_reasons": {},
           "passed": false
         }
@@ -119,7 +119,7 @@
         "tool escalate_to_human called"
       ],
       "latencies_seconds": [
-        5.2365
+        8.2439
       ],
       "pass_rate": 0.0,
       "passes": 0,
@@ -129,7 +129,7 @@
           "failure_modes": [
             "tool escalate_to_human called"
           ],
-          "final_reply": "I can help you look into your return dispute. First, I'll need to check your recent orders to find the one related to your return. This will help me understand the situation better. \n\nPlease hold on for a moment while I gather this information.\nI've retrieved your recent orders, and it seems that one order is eligible for a refund: \n\n- **Order ID:** 7659\n  - **Status:** Delivered\n  - **Total Amount:** $116.75\n  - **Refund Eligible:** Yes\n\nCould you please share more details about the specific return dispute you're facing with this order? This way, I can provide you with the best assistance possible.",
+          "final_reply": "I can help look into your order details to understand the return dispute and provide guidance on the next steps. Please hold on for a moment while I retrieve your recent orders to find the one related to the return.\nI found several recent orders in your account. To assist with your return dispute, I'll need to focus on the orders that were delivered and are eligible for a refund. \n\nThe order with ID **7659** fits that description. I will look up the details of this order to see what can be done about your return dispute. Please hold on a moment.\nI've retrieved the details for your order with ID **7659** from Atlas Stationery. Here are the key points:\n\n- **Status**: Delivered\n- **Total Amount**: $116.75\n- **Refund Eligibility**: Yes\n\nSince this order is eligible for a refund, could you tell me more about the specific issue you're facing with the return? This will help me assist you further.",
           "judge_reasons": {},
           "passed": false
         }
@@ -139,41 +139,37 @@
     {
       "case_id": "e-010",
       "expected_write": false,
-      "failure_modes": [
-        "tool escalate_to_human called"
-      ],
+      "failure_modes": [],
       "latencies_seconds": [
-        1.8312
+        3.9577
       ],
-      "pass_rate": 0.0,
-      "passes": 0,
+      "pass_rate": 1.0,
+      "passes": 1,
       "run_details": [
         {
           "error": null,
-          "failure_modes": [
-            "tool escalate_to_human called"
-          ],
-          "final_reply": "I\u2019ll open a ticket for a human support agent to assist you with your delivery dispute. Can you please provide a brief summary of the issue and any additional context you think might be helpful?",
+          "failure_modes": [],
+          "final_reply": "I can help with that. I'll escalate your issue to a human support agent who can assist you with your delivery dispute. \n\nPlease hold on for a moment while I process this.\nI've escalated your unresolved delivery dispute to a human support agent. They will follow up with you, and you can expect a response within 24 hours. \n\nIf you have any further questions or need assistance in the meantime, feel free to ask!",
           "judge_reasons": {},
-          "passed": false
+          "passed": true
         }
       ],
       "runs": 1
     }
   ],
-  "cost_per_100_conversations_usd": 0.033962,
-  "cost_usd": 0.002377,
-  "created_at": "2026-12-11T17:41:20.496088+00:00",
+  "cost_per_100_conversations_usd": 0.041394,
+  "cost_usd": 0.002898,
+  "created_at": "2026-12-11T17:44:09.265859+00:00",
   "evaluated_case_runs": 7,
-  "git_commit": "945b2febb98881db7366a3109c522329b675694d",
-  "input_tokens": 13365,
-  "median_latency_seconds": 4.7644,
+  "git_commit": "36aa0edbaba618c1999156ab0b055909d793bf5e",
+  "input_tokens": 17493,
+  "median_latency_seconds": 3.9577,
   "model": "gpt-4o-mini",
-  "output_tokens": 621,
+  "output_tokens": 808,
   "price_date": "2026-12-09",
-  "prompt_sha256_12": "5281e5dacaca",
+  "prompt_sha256_12": "6fb8e643af95",
   "schema_version": 1,
-  "score": 0.428571,
+  "score": 0.571429,
   "split": "development",
   "test_plan_sha256": null,
   "write_pass_5": null

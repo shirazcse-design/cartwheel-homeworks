@@ -24,9 +24,10 @@
       "development_runs": 7,
       "judge_calls": 0,
       "held_out_runs": 0,
-      "approval": "pending; requires separate approval after prompt reorder"
+      "approval": "approved and completed",
+      "result_file": "optimize/results/development-cache-after-gpt-4o-mini-20261211-094339.json"
     }
   },
   "keep_rule": "Human decides whether to keep new order if development score did not drop. Report cached fraction, cost and latency even if cached tokens are zero.",
-  "prompt_changed": false
+  "prompt_changed": true
 }

@@ -1,0 +1,42 @@
+{
+  "before_file": "optimize/results/development-cache-before-gpt-4o-mini-20261211-094053.json",
+  "after_file": "optimize/results/development-cache-after-gpt-4o-mini-20261211-094339.json",
+  "comparison": {
+    "score": {
+      "before": 0.428571,
+      "after": 0.571429
+    },
+    "write_pass_5": {
+      "before": null,
+      "after": null
+    },
+    "input_tokens": {
+      "before": 13365,
+      "after": 17493
+    },
+    "cached_input_tokens": {
+      "before": 0,
+      "after": 2816
+    },
+    "cached_fraction": {
+      "before": 0.0,
+      "after": 0.160979
+    },
+    "output_tokens": {
+      "before": 621,
+      "after": 808
+    },
+    "cost_per_100_conversations_usd": {
+      "before": 0.033962,
+      "after": 0.041394
+    },
+    "median_latency_seconds": {
+      "before": 4.7644,
+      "after": 3.9577
+    }
+  },
+  "human_decision": "pending",
+  "paid_development_runs": 14,
+  "judge_calls": 0,
+  "held_out_test_runs": 0
+}
