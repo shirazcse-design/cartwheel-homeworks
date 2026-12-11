@@ -1,0 +1,19 @@
+{
+  "candidate": "fewer-tokens",
+  "part": "B",
+  "human_choice": "A: shorter replies",
+  "change_layer": "prompt",
+  "prediction": "Compact final answers and order summaries reduce output tokens without losing requested facts, policy identifiers, action status or necessary limitations. Additional system-prompt tokens may offset output savings; evaluate total cost and latency.",
+  "baseline_result": "optimize/results/development-final-gpt-4o-mini-20261210-070427.json",
+  "baseline_score": 0.571429,
+  "baseline_cost_per_100_conversations_usd": 0.037181,
+  "evaluation": {
+    "model": "gpt-4o-mini",
+    "development_case_runs": 7,
+    "judge_calls": 0,
+    "held_out_test_runs": 0,
+    "status": "awaiting paid-run approval"
+  },
+  "keep_rule": "Human decides: keep if cost or latency falls without reducing development score or write_pass_5. write_pass_5 is not applicable in this split.",
+  "coverage_limit": "Development cases cover policy citations and escalation, not order-list completeness; do not claim comprehensive order-list validation."
+}

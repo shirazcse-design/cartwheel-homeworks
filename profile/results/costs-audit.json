@@ -1,0 +1,36 @@
+{
+  "scope": "Selected HW3 export, saved HW5 v0-v2 verdicts, and HW7 before/after periods; not all account usage or an invoice.",
+  "pricing_checked": "2026-12-11",
+  "prices_per_million_tokens_usd": {
+    "gpt-4o-mini": {
+      "input": 0.15,
+      "output": 0.6
+    },
+    "claude-opus-4-6": {
+      "input": 5,
+      "output": 25
+    }
+  },
+  "price_sources": [
+    "https://developers.openai.com/api/docs/models/gpt-4o-mini",
+    "https://platform.claude.com/docs/en/models/opus-4-6/overview"
+  ],
+  "customer_cached_input_tokens": 172416,
+  "hw7_input_surrogate_mean_characters": 9339.86,
+  "estimated_judge_cost_omissions": [
+    "Provider/schema overhead",
+    "Actual retry requests",
+    "Actual caching and cache-write charges",
+    "Unretained judge executions"
+  ],
+  "attribution": "Call sites are application entry points invoking SDK/DocETL, not directly observed stack traces. Lines reflect this checkout.",
+  "sources_sha256": {
+    "traces/support_traces.json": "cecf66c1baecc74c3ff838efdc37666bb9b651c35ab6ddd1507bd38a228e0b82",
+    "analysis/state/hw5_trace_inputs.json": "cfea5441c66cfd4bf21f309efadd35df9cda6c75454768f8bae6567af5afdb41",
+    "monitoring/history.jsonl": "265440f6180ca4695fa14e767021d834a8c03e06bd1ac1c68da60ec43be0bb20",
+    "analysis/state/judges/unsupported_policy_claim-v3.json": "ad599af3f5c956a4f484a1df680d12a01ea375e58fedbcc3e32cbec8e962e2c4",
+    "analysis/state/judges/unsupported_factual_claim-v0.json": "2a15115bcabf77040cbb47f4643d6e193c19125e15aaf36ea9ca46b24746e044",
+    "analysis/state/judges/unsupported_factual_claim-v1.json": "73ab517e8d0391785ae40a31880bb67bb2a86905c49b68c63bd15fbe523ac56d",
+    "analysis/state/judges/unsupported_factual_claim-v2.json": "e69207909c59c8e8bcbf7a14da3ebce848ae48c919dddb5f4e6ccc788ad405ff"
+  }
+}

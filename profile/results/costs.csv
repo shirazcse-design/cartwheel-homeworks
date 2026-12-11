@@ -1,0 +1,4 @@
+cost_category,call_site,purpose,model,calls,input_tokens,output_tokens,cost_usd
+customer_conversation,server/app.py:254,HW3 support export; measured API usage and saved Langfuse generation costs; observation-ID deduplicated; server attribution from scenario-runner architecture,gpt-4o-mini-2024-07-18,605,739921,50112,0.128124
+judge,analysis/helpers/scale.py:259,"ESTIMATE: HW5 v0-v2 saved prediction records; ceil(characters/4), reconstructed input and saved critique/output; calls are logical verdicts, retries/cache hits unknown; standard uncached pricing",gpt-4o-mini,159,1066676,23441,0.174066
+judge,monitoring/run_judges.py:127,ESTIMATE: HW7 before/after logical judge calls only; input=frozen prompt + wrapper + mean HW5 input size (surrogate); output=assumed 200 tokens/verdict; retries/cache unknown; excludes later 50-call Actions run and access test; standard uncached pricing,claude-opus-4-6,29,83346,5800,0.56173
