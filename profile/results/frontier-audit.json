@@ -1,0 +1,59 @@
+{
+  "price_basis": "Common standard prices checked 2026-12-11; API usage repriced offline. Not an invoice.",
+  "prices_per_million_tokens_usd": {
+    "input": "0.15",
+    "cached_input": "0.075",
+    "output": "0.60"
+  },
+  "price_source": "https://developers.openai.com/api/docs/models/gpt-4o-mini",
+  "formula": "((input-cached)*0.15 + cached*0.075 + output*0.60)/1000000 * 100/evaluated_case_runs",
+  "dominance": "Equal or better development score and equal or lower cost; at least one strict improvement. Compare unrounded costs.",
+  "write_pass_5": "Blank means not measured: these seven cases have no expected writes; it does not mean zero or a pass.",
+  "limitations": "Seven cases, one trial each. Latency and write_pass_5 do not determine dominance. Retain rejected experiments in the table. Human configuration decision pending.",
+  "sources": [
+    {
+      "source": "optimize/results/development-final-gpt-4o-mini-20261210-070427.json",
+      "sha256": "dcb557f30fd234660187d7d1f1b22b34bfc25a073629ede4480477beef4760df",
+      "candidate": "final",
+      "input_tokens": 14455,
+      "cached_input_tokens": 1152,
+      "output_tokens": 724,
+      "evaluated_case_runs": 7,
+      "original_reported_cost_per_100_conversations_usd": 0.037181,
+      "common_price_cost_per_100_conversations_usd": 0.035946428571428574
+    },
+    {
+      "source": "optimize/results/development-fewer-tokens-gpt-4o-mini-20261211-080504.json",
+      "sha256": "281d6eb7333e9f1aac35567e54fc437f2bcf9cbeb1b773bc4ef27344ed0e1e12",
+      "candidate": "fewer-tokens",
+      "input_tokens": 23224,
+      "cached_input_tokens": 12288,
+      "output_tokens": 1091,
+      "evaluated_case_runs": 7,
+      "original_reported_cost_per_100_conversations_usd": 0.059117,
+      "common_price_cost_per_100_conversations_usd": 0.045951428571428574
+    },
+    {
+      "source": "optimize/results/development-cache-before-gpt-4o-mini-20261211-094053.json",
+      "sha256": "9812eaddc5142c27e986e1732b43b357e97ca3c92050327d2c1455c689827658",
+      "candidate": "cache-before",
+      "input_tokens": 13365,
+      "cached_input_tokens": 0,
+      "output_tokens": 621,
+      "evaluated_case_runs": 7,
+      "original_reported_cost_per_100_conversations_usd": 0.033962,
+      "common_price_cost_per_100_conversations_usd": 0.03396214285714286
+    },
+    {
+      "source": "optimize/results/development-cache-after-gpt-4o-mini-20261211-094339.json",
+      "sha256": "2516db8d3cc252cc13a186ead1c321528ae8159af9bbf17c73db8f9023136db3",
+      "candidate": "cache-after",
+      "input_tokens": 17493,
+      "cached_input_tokens": 2816,
+      "output_tokens": 808,
+      "evaluated_case_runs": 7,
+      "original_reported_cost_per_100_conversations_usd": 0.041394,
+      "common_price_cost_per_100_conversations_usd": 0.041393571428571425
+    }
+  ]
+}

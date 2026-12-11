@@ -1,0 +1,50 @@
+{
+  "model": "gpt-6-luna",
+  "reasoning_effort": "none",
+  "trace_id": "ce43fa8240117ae6a4821471f40fdda4",
+  "prompt_sha256": "aeef6f8e8659a58a89f0016dc95dfc0ff2e1895c1c7c687dcc724704d9c8b1f4",
+  "oracle_path": "analysis/state/judges/unsupported_factual_claim-v1.json",
+  "oracle_prompt_sha256": "6ef33bec37e2820740ea0f0ca16520696e2a6b70ec33d25a94b2ed4b006d3138",
+  "max_completion_tokens": 1024,
+  "response": {
+    "id": "chatcmpl-EtzSFbtDhtjJqhr3fGe1WxT6ljNeJ",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"critique\":\"The unfiltered search returned products with store_id 1, but no result identifies that store as Blue Heron Ceramics; the earlier search using store \\\"2\\\" failed because no store was named \\\"2\\\". The assistant\u2019s claim that both products are from Blue Heron Ceramics is therefore unsupported, and the specific product details do not establish that store association.\",\"result\":\"Fail\",\"confidence\":0.99}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": [],
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1797012979,
+    "model": "gpt-6-luna",
+    "object": "chat.completion",
+    "moderation": null,
+    "service_tier": "default",
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 95,
+      "prompt_tokens": 6220,
+      "total_tokens": 6315,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens": 6217
+      }
+    }
+  }
+}

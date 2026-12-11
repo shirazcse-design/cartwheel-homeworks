@@ -1,4 +1,8 @@
-# Homework 9 — Part A cost profile
+# Homework 9 — Cost reduction evidence
+
+[Final HW9 report: Parts A–E, decisions, and reproduction commands](report/hw9-report.md)
+
+## Part A cost profile
 
 Reproduce from the repository root, without network access or model calls:
 
@@ -31,3 +35,26 @@ HW7 before/after history records 15 and 14 logical judge calls. Complete inputs 
 Costs assume standard uncached pricing: GPT-4o-mini $0.15/$0.60 and Claude Opus 4.6 $5/$25 per million input/output tokens, checked December 11, 2026. Sources: [OpenAI model pricing](https://developers.openai.com/api/docs/models/gpt-4o-mini) and [Anthropic model pricing](https://platform.claude.com/docs/en/models/opus-4-6/overview). They exclude provider/schema overhead, actual retries, actual caching/cache writes and unretained executions. Estimated historical costs at this price basis may differ from billed amounts.
 
 The audit contains input-file SHA256 hashes so changes to source evidence can be detected. Source datasets stay in their existing locations; no raw traces or secrets are copied into this directory.
+
+## Part E: score and cost frontier
+
+Rebuild without model calls:
+
+```bash
+.venv/bin/python profile/scripts/build_frontier.py
+```
+
+The outputs are [frontier.csv](results/frontier.csv) and [frontier-audit.json](results/frontier-audit.json). All four rows use the same seven development cases. Cost is recomputed from saved usage at the same GPT-4o-mini standard rates: $0.15 uncached input, $0.075 cached input, and $0.60 output per million tokens. HW8 final and Part B originally billed cached tokens at the full input rate because their saved configuration did not contain a cached-input price. The audit preserves their original reported costs and file hashes; source results are not edited. Repricing does not rerun experiments or reverse the student's keep/revert decisions.
+
+| Candidate | Development score | Common-price cost / 100 conversations | Median latency (seconds) | Status |
+|---|---:|---:|---:|---|
+| HW8 final | 4/7 | $0.035946 | 4.7381 | frontier |
+| fewer-tokens (reverted) | 5/7 | $0.045951 | 5.6491 | frontier |
+| cache-before | 3/7 | $0.033962 | 4.7644 | frontier |
+| cache-after (kept in Part C) | 4/7 | $0.041394 | 3.9577 | dominated |
+
+The HW8 final run dominates cache-after because it has the same observed score at lower cost. Cache-after was faster, but latency is not part of the assignment's dominance definition. A frontier row is not automatically the configuration to deploy: fewer-tokens remains a rejected experiment, and cache-before has a lower observed score. All write_pass_5 values are blank because these cases contain no expected writes; write reliability was not measured. Results are small, single-trial samples, not proof that one prompt always performs better. The student's final configuration choice remains pending.
+
+## Final configuration choice
+
+The student selected **HW8 final (GPT-4o-mini)**: development score 4/7, common-price cost $0.035946 per 100 conversations, and median latency 4.7381 seconds. It preserves the baseline score at lower observed cost than cache-after. The fewer-tokens experiment remains reverted; cache-before had a lower score. The cascade is rejected for deployment. See `results/final-selection.json` for the exact saved run, version, and human decision. For final submission, `agent/agent.py` was restored byte-for-byte to the selected HW8 version; the Part C experiment remains preserved in history and saved results.

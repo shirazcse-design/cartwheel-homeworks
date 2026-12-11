@@ -1,0 +1,50 @@
+{
+  "model": "gpt-6-luna",
+  "reasoning_effort": "none",
+  "trace_id": "e5059036ad034eb3a53a91ec592c4fda",
+  "prompt_sha256": "24390f8776777a68d9557a89ceb08075e341e3f00b13c8697afcfc32326d3f9f",
+  "oracle_path": "analysis/state/judges/unsupported_factual_claim-v1.json",
+  "oracle_prompt_sha256": "6ef33bec37e2820740ea0f0ca16520696e2a6b70ec33d25a94b2ed4b006d3138",
+  "max_completion_tokens": 1024,
+  "response": {
+    "id": "chatcmpl-EtzCFnjJaK1LZ4Vb9KsvF9JcuKxNa",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"critique\":\"The result supports that an order was delivered on December 24, 2025. However, it provides only numeric store_id 9 and product_id 331; it does not establish that this order is the Slim Dry Bag or that store 9 is Trailhead Supply. The assistant's identification of the order as the requested product and store, and thus its delivery-status answer for that item, is unsupported.\",\"result\":\"Fail\",\"confidence\":0.99}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": [],
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1797011987,
+    "model": "gpt-6-luna",
+    "object": "chat.completion",
+    "moderation": null,
+    "service_tier": "default",
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 104,
+      "prompt_tokens": 6068,
+      "total_tokens": 6172,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens": 6065
+      }
+    }
+  }
+}

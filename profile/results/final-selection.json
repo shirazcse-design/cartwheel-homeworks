@@ -1,0 +1,17 @@
+{
+  "selected_configuration": "HW8 final",
+  "human_approved": true,
+  "recorded_at": "2026-12-11T19:03:11.875405+00:00",
+  "source_result": "optimize/results/development-final-gpt-4o-mini-20261210-070427.json",
+  "source_sha256": "dcb557f30fd234660187d7d1f1b22b34bfc25a073629ede4480477beef4760df",
+  "agent_version_commit": "269b79c301f200578c37bc8da74e117d84d18883",
+  "prompt_sha256_12": "5281e5dacaca",
+  "model": "gpt-4o-mini",
+  "development_score": 0.571429,
+  "cost_per_100_conversations_usd_common_price": 0.035946428571428574,
+  "reason": "Preserves the HW8 baseline development score at lower cost than cache-after. Fewer-tokens was reverted due to increased cost and latency; cache-before had a lower score.",
+  "cascade_decision": "reject_for_deployment",
+  "limitations": "Seven development cases, one trial each; write reliability not measured. No additional evaluation run performed.",
+  "scope": "Final configuration selected by the student; agent/agent.py restored byte-for-byte to the selected HW8 version for final submission.",
+  "source_restored": true
+}

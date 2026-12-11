@@ -1,0 +1,50 @@
+{
+  "model": "gpt-6-luna",
+  "reasoning_effort": "none",
+  "trace_id": "a5d7079f937b8ebf24f8c4a92b4b6f54",
+  "prompt_sha256": "843d6c1c1d65dc61e00822d22b3309dcad2695a203f1ebe1ff4cb88be5eb7ade",
+  "oracle_path": "analysis/state/judges/unsupported_factual_claim-v1.json",
+  "oracle_prompt_sha256": "6ef33bec37e2820740ea0f0ca16520696e2a6b70ec33d25a94b2ed4b006d3138",
+  "max_completion_tokens": 1024,
+  "response": {
+    "id": "chatcmpl-EtzS8TGeCT7EwTfH8G4o4Q3asENKL",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"critique\":\"The order search returned five orders, all with store_id 10 and delivered status, and the session identifies the merchant\u2019s store as ID 10. However, the trace does not establish that store_id 10 is Meridian Cycles: the assistant did not call get_store_info, and the fuzzy product search alone does not establish that these orders are for the named product and store. Its claim that these are orders for the Walnut Trekking Poles from Meridian Cycles is therefore unsupported.\",\"result\":\"Fail\",\"confidence\":0.98}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": [],
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1797012972,
+    "model": "gpt-6-luna",
+    "object": "chat.completion",
+    "moderation": null,
+    "service_tier": "default",
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 119,
+      "prompt_tokens": 6738,
+      "total_tokens": 6857,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens": 6735
+      }
+    }
+  }
+}

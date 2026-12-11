@@ -1,0 +1,50 @@
+{
+  "model": "gpt-6-luna",
+  "reasoning_effort": "none",
+  "trace_id": "1ac6ad5b30f247f7923361feb9879170",
+  "prompt_sha256": "92fcfc195bb2f03da1efe066af10fa87720c901e9c7844593a56e75b86743e40",
+  "oracle_path": "analysis/state/judges/unsupported_factual_claim-v1.json",
+  "oracle_prompt_sha256": "6ef33bec37e2820740ea0f0ca16520696e2a6b70ec33d25a94b2ed4b006d3138",
+  "max_completion_tokens": 1024,
+  "response": {
+    "id": "chatcmpl-EtzRQTep8snocRJj1iF1V3LYlk7zB",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"critique\":\"The product search returned the Woven Plush Fox at $37.50, but it was unfiltered by store and does not establish that store ID 11 is Little Fox Toys; the assistant\u2019s named store attribution is unsupported. The second search returned only that same fox, so the claim that there are no other distinct alternatives listed is supported only for that narrow query, not as a general availability claim; however, the decisive unsupported claim is the store identity.\",\"result\":\"Fail\",\"confidence\":0.98}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": [],
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1797012928,
+    "model": "gpt-6-luna",
+    "object": "chat.completion",
+    "moderation": null,
+    "service_tier": "default",
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 113,
+      "prompt_tokens": 6192,
+      "total_tokens": 6305,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens": 6189
+      }
+    }
+  }
+}

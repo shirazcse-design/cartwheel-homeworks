@@ -1,0 +1,50 @@
+{
+  "model": "gpt-6-luna",
+  "reasoning_effort": "none",
+  "trace_id": "34c55e27d092ea4f3b0bab6ac7e6e218",
+  "prompt_sha256": "6823c4cff9d001ca61a67e433cc27507f3d320f9326b2138cdfb1abec4df0c5d",
+  "oracle_path": "analysis/state/judges/unsupported_factual_claim-v1.json",
+  "oracle_prompt_sha256": "6ef33bec37e2820740ea0f0ca16520696e2a6b70ec33d25a94b2ed4b006d3138",
+  "max_completion_tokens": 1024,
+  "response": {
+    "id": "chatcmpl-EtzBUQWeYzWUiBhJu1M2RtIJdVbJo",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"critique\":\"The assistant accurately reports the first five orders, including their IDs, amounts, statuses, dates, and refund eligibility, all of which match the tool result. It presents these as an excerpt (\u201cHere are your recent orders\u201d) without claiming that the five listed are the complete set; the result contains 14 orders, so the omission does not create a false factual claim. Store and product IDs are repeated as returned, without unsupported name mappings.\",\"result\":\"Pass\",\"confidence\":0.99}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": [],
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1797011940,
+    "model": "gpt-6-luna",
+    "object": "chat.completion",
+    "moderation": null,
+    "service_tier": "default",
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 109,
+      "prompt_tokens": 7719,
+      "total_tokens": 7828,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens": 7716
+      }
+    }
+  }
+}

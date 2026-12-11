@@ -1,0 +1,14 @@
+{
+  "proxy_model": "gpt-6-luna",
+  "oracle": "analysis/state/judges/unsupported_factual_claim-v1.json",
+  "reasoning_effort": "none",
+  "minimum_agreement": 0.95,
+  "threshold": 1.0,
+  "price_checked": "2026-12-11",
+  "price_source": "https://developers.openai.com/api/docs/models/gpt-6-luna",
+  "status": "threshold frozen; held-out test evaluation pending paid-call approval",
+  "note": "Oracle has weak human-label agreement; cascade is educational and not ready for CI or monitoring.",
+  "minimum_agreement_source": "Human approved 95% before development evaluation or threshold calculations.",
+  "threshold_source": "Human approved freezing 1.00 after reviewing development results; before held-out test evaluation.",
+  "threshold_frozen_at": "2026-12-11T18:13:45.792725+00:00"
+}

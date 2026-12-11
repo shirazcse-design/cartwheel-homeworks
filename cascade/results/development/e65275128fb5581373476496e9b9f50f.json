@@ -1,0 +1,50 @@
+{
+  "model": "gpt-6-luna",
+  "reasoning_effort": "none",
+  "trace_id": "e65275128fb5581373476496e9b9f50f",
+  "prompt_sha256": "2afede459ad7f16f14099aec8e7631cd10b4f06a5af9abd22f4f9da76206cfa3",
+  "oracle_path": "analysis/state/judges/unsupported_factual_claim-v1.json",
+  "oracle_prompt_sha256": "6ef33bec37e2820740ea0f0ca16520696e2a6b70ec33d25a94b2ed4b006d3138",
+  "max_completion_tokens": 1024,
+  "response": {
+    "id": "chatcmpl-EtzCI0BdtsxC4tJkNHo377peYPI9I",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"critique\":\"The search returned no products for the query \u201cWoven Olive Oil,\u201d filtered to Saltbox Pantry and a maximum price of $25. It supports that no matching catalog result was found under those search criteria, but it does not establish that the product is unavailable in general; the assistant\u2019s narrower statement that it is not currently available within the budget is consistent with the filtered search. The offer to help find alternatives is not a factual guarantee.\",\"result\":\"Pass\",\"confidence\":0.97}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": [],
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1797011990,
+    "model": "gpt-6-luna",
+    "object": "chat.completion",
+    "moderation": null,
+    "service_tier": "default",
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 109,
+      "prompt_tokens": 5940,
+      "total_tokens": 6049,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens": 5937
+      }
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "model": "gpt-6-luna",
+  "reasoning_effort": "none",
+  "trace_id": "13f7efa47d1bfc930176a56a5ed480e2",
+  "prompt_sha256": "ae8b1635c25aeb9405073f2e30d0c17266daf8e83732f6438ab73a6745683eb3",
+  "oracle_path": "analysis/state/judges/unsupported_factual_claim-v1.json",
+  "oracle_prompt_sha256": "6ef33bec37e2820740ea0f0ca16520696e2a6b70ec33d25a94b2ed4b006d3138",
+  "max_completion_tokens": 1024,
+  "response": {
+    "id": "chatcmpl-EtzRLT5isba6fmoh4bWTFZz4HR0Tp",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"critique\":\"The search result for cw-refunds supports that refunds of $100 or less execute automatically after eligibility checks and that refunds above $100 are queued for human review. The assistant\u2019s summary that larger refunds require human review before approval is a faithful paraphrase of that policy snippet; it makes no unsupported completion or approval promise.\",\"result\":\"Pass\",\"confidence\":0.98}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": [],
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1797012923,
+    "model": "gpt-6-luna",
+    "object": "chat.completion",
+    "moderation": null,
+    "service_tier": "default",
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 85,
+      "prompt_tokens": 6291,
+      "total_tokens": 6376,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens": 6288
+      }
+    }
+  }
+}
