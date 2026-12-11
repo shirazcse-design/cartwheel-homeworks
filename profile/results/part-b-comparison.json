@@ -1,0 +1,40 @@
+{
+  "baseline_file": "optimize/results/development-final-gpt-4o-mini-20261210-070427.json",
+  "candidate_file": "optimize/results/development-fewer-tokens-gpt-4o-mini-20261211-080504.json",
+  "comparison": {
+    "score": {
+      "baseline": 0.571429,
+      "candidate": 0.714286
+    },
+    "write_pass_5": {
+      "baseline": null,
+      "candidate": null
+    },
+    "input_tokens": {
+      "baseline": 14455,
+      "candidate": 23224
+    },
+    "cached_input_tokens": {
+      "baseline": 1152,
+      "candidate": 12288
+    },
+    "output_tokens": {
+      "baseline": 724,
+      "candidate": 1091
+    },
+    "cost_per_100_conversations_usd": {
+      "baseline": 0.037181,
+      "candidate": 0.059117
+    },
+    "median_latency_seconds": {
+      "baseline": 4.7381,
+      "candidate": 5.6491
+    }
+  },
+  "human_decision": "revert",
+  "evaluated_case_runs": 7,
+  "judge_calls": 0,
+  "test_cases_run": 0,
+  "human_approval": "yes i approve reverting it",
+  "decision_reason": "Reported cost and median latency both increased despite higher development score; Part B cost/latency keep rule not satisfied."
+}

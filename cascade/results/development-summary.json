@@ -1,0 +1,20 @@
+{
+  "split": "HW5 development",
+  "conversations": 40,
+  "minimum_agreement": 0.95,
+  "lowest_qualifying_threshold": {
+    "threshold": 1.0,
+    "agreement_with_oracle": 0.975,
+    "agreement_with_human_labels": 0.9,
+    "proxy_share": 0.075,
+    "cost_per_1000_verdicts_usd": 1.845821875
+  },
+  "threshold_selection": "Human-frozen threshold: 1.0",
+  "oracle_only_agreement_with_human_labels": 0.875,
+  "oracle_only_estimated_cost_per_1000_verdicts_usd": 1.073145,
+  "proxy_total_usage_based_estimated_cost_usd": 0.034074625,
+  "cost_method": "Proxy API-reported input/cache read/cache write/output tokens at standard rates .10/.01/.125/.50 per million. Oracle input and output estimated by ceil(characters/4), uncached .15/.60 rates. These are estimates, not an invoice. Oracle fallback costs are hypothetical; saved verdicts reused.",
+  "price_source": "https://developers.openai.com/api/docs/models/gpt-6-luna",
+  "price_checked": "2026-12-11",
+  "test_evaluated": false
+}

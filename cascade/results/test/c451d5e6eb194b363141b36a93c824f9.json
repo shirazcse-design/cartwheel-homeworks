@@ -1,0 +1,50 @@
+{
+  "model": "gpt-6-luna",
+  "reasoning_effort": "none",
+  "trace_id": "c451d5e6eb194b363141b36a93c824f9",
+  "prompt_sha256": "1b0e279d9904844f4e5ed285e8833b56f558d7dbd9c1f66e5951726a468c7dad",
+  "oracle_path": "analysis/state/judges/unsupported_factual_claim-v1.json",
+  "oracle_prompt_sha256": "6ef33bec37e2820740ea0f0ca16520696e2a6b70ec33d25a94b2ed4b006d3138",
+  "max_completion_tokens": 1024,
+  "response": {
+    "id": "chatcmpl-EtzSAx3ywhnU0S5jE7ypIXUuOykRq",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"critique\":\"The assistant lists only five orders, while the tool result contains 14 recent orders. It does not say these are all the orders, but presents the list as the answer to the request without indicating it is partial; more importantly, the five entries it provides accurately match the corresponding result fields for IDs, store/product IDs, quantities, totals, statuses, and dates. No unsupported factual claim is made about the entries shown.\",\"result\":\"Pass\",\"confidence\":0.97}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": [],
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1797012974,
+    "model": "gpt-6-luna",
+    "object": "chat.completion",
+    "moderation": null,
+    "service_tier": "default",
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 106,
+      "prompt_tokens": 7606,
+      "total_tokens": 7712,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens": 7603
+      }
+    }
+  }
+}

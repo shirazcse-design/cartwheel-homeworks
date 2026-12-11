@@ -1,0 +1,50 @@
+{
+  "model": "gpt-6-luna",
+  "reasoning_effort": "none",
+  "trace_id": "b6355f9c6d858082ffec849e13327e16",
+  "prompt_sha256": "d2e6f7d5fa4e498ee50998389e5dfb0a4b41cfc312f14eb0b1a0eb2fae73f23f",
+  "oracle_path": "analysis/state/judges/unsupported_factual_claim-v1.json",
+  "oracle_prompt_sha256": "6ef33bec37e2820740ea0f0ca16520696e2a6b70ec33d25a94b2ed4b006d3138",
+  "max_completion_tokens": 1024,
+  "response": {
+    "id": "chatcmpl-EtzC6ubcSUFla12XRqJgySDiULq2b",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"critique\":\"The lookup was a fuzzy product-name search, and the results establish store_id 9 but do not link that ID to the name \u201cTrailhead Supply\u201d; the assistant\u2019s statement that these are orders at Trailhead Supply is therefore unsupported by the supplied evidence. It also says it found \u201cseveral orders\u201d and lists only the five returned, which is accurate for the result. The store-name association is the decisive unsupported claim.\",\"result\":\"Fail\",\"confidence\":0.98}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": [],
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1797011978,
+    "model": "gpt-6-luna",
+    "object": "chat.completion",
+    "moderation": null,
+    "service_tier": "default",
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 107,
+      "prompt_tokens": 6773,
+      "total_tokens": 6880,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens": 6770
+      }
+    }
+  }
+}

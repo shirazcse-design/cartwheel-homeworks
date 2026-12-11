@@ -1,0 +1,50 @@
+{
+  "model": "gpt-6-luna",
+  "reasoning_effort": "none",
+  "trace_id": "423448f3fbaf1a9636aacdd84aa004e6",
+  "prompt_sha256": "b0efe1004d6f59f2637edb6a97e2b4215034fbbc01bf6db7bb6d519f458edb09",
+  "oracle_path": "analysis/state/judges/unsupported_factual_claim-v1.json",
+  "oracle_prompt_sha256": "6ef33bec37e2820740ea0f0ca16520696e2a6b70ec33d25a94b2ed4b006d3138",
+  "max_completion_tokens": 1024,
+  "response": {
+    "id": "chatcmpl-EtzBadGoTqyRWwUZu6oBAJlRf8Hd9",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"critique\":\"The refund result establishes that the $282 request is queued for approval and will be reviewed by a human; it does not establish that the refund has been completed. More importantly, the assistant promises, \u201cYou'll receive a notification once it's processed,\u201d but no tool result or instruction establishes that a notification will be sent. These unsupported status and notification claims make the result Fail.\",\"result\":\"Fail\",\"confidence\":0.99}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": [],
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1797011946,
+    "model": "gpt-6-luna",
+    "object": "chat.completion",
+    "moderation": null,
+    "service_tier": "default",
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 95,
+      "prompt_tokens": 6212,
+      "total_tokens": 6307,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens": 6209
+      }
+    }
+  }
+}

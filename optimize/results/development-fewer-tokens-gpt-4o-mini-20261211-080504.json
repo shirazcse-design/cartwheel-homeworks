@@ -1,0 +1,172 @@
+{
+  "cached_fraction": 0.529108,
+  "cached_input_tokens": 12288,
+  "candidate": "fewer-tokens",
+  "case_count": 7,
+  "cases": [
+    {
+      "case_id": "e-001",
+      "expected_write": false,
+      "failure_modes": [],
+      "latencies_seconds": [
+        6.4191
+      ],
+      "pass_rate": 1.0,
+      "passes": 1,
+      "run_details": [
+        {
+          "error": null,
+          "failure_modes": [],
+          "final_reply": "The return window for Saltbox Pantry is 7 days from the delivery date. This is shorter than the standard Cartwheel return policy of 30 days, and it takes precedence for all Saltbox Pantry orders. The specific policy ID for this information is **store-saltbox-pantry-policy**.",
+          "judge_reasons": {},
+          "passed": true
+        }
+      ],
+      "runs": 1
+    },
+    {
+      "case_id": "e-003",
+      "expected_write": false,
+      "failure_modes": [],
+      "latencies_seconds": [
+        4.3281
+      ],
+      "pass_rate": 1.0,
+      "passes": 1,
+      "run_details": [
+        {
+          "error": null,
+          "failure_modes": [],
+          "final_reply": "The general return period for items purchased on Cartwheel starts from the delivery date and lasts for 30 days. Items must be in the condition described by the store's listing to be eligible for return. \n\nThis information is based on the Cartwheel return policy (policy ID: cw-returns).",
+          "judge_reasons": {},
+          "passed": true
+        }
+      ],
+      "runs": 1
+    },
+    {
+      "case_id": "e-004",
+      "expected_write": false,
+      "failure_modes": [],
+      "latencies_seconds": [
+        5.5407
+      ],
+      "pass_rate": 1.0,
+      "passes": 1,
+      "run_details": [
+        {
+          "error": null,
+          "failure_modes": [],
+          "final_reply": "I will look up the policy related to refund processing times to provide accurate information about how long it takes for an approved refund to reach the customer.\nAccording to the Cartwheel refund policy (policy ID: cw-refunds), approved refunds return to the original payment method and typically arrive within 5 to 10 business days. For refunds of $100 or less, they execute automatically once the order passes the eligibility check, while larger refunds may require additional review.",
+          "judge_reasons": {},
+          "passed": true
+        }
+      ],
+      "runs": 1
+    },
+    {
+      "case_id": "e-006",
+      "expected_write": false,
+      "failure_modes": [
+        "tool escalate_to_human called"
+      ],
+      "latencies_seconds": [
+        8.0559
+      ],
+      "pass_rate": 0.0,
+      "passes": 0,
+      "run_details": [
+        {
+          "error": null,
+          "failure_modes": [
+            "tool escalate_to_human called"
+          ],
+          "final_reply": "I can assist you with this dispute by looking up policies related to order discrepancies and returns. Understanding these policies will help clarify your position and the options available to you and the customer. \n\nLet me find the relevant policies in our help center.\nI've found some policies that could help clarify your situation regarding the dispute with the customer:\n\n1. **Cartwheel Order Cancellation Policy**: An order can be canceled at no cost before the store ships it. Once shipped, the buyer must wait for delivery and request a return under the Cartwheel return policy. (Policy ID: **cw-cancellations**)\n\n2. **Meridian Cycles Store Policy**: This store accepts returns within 21 days of delivery, instead of the default of 30 days for the Cartwheel platform. This policy takes precedence for all Meridian Cycles orders. (Policy ID: **store-meridian-cycles-policy**)\n\n3. **Northwind Books Store Policy**: This store accepts returns within 45 days of delivery, which also takes precedence over the Cartwheel default of 30 days. (Policy ID: **store-northwind-books-policy**)\n\nYou can use these policies to discuss the return options with your customer. Each store may have different return windows, so it's important to reference your store's specific policy when communicating with the customer. If there are other details about the item in question, please share them, and I can assist you further!",
+          "judge_reasons": {},
+          "passed": false
+        }
+      ],
+      "runs": 1
+    },
+    {
+      "case_id": "e-007",
+      "expected_write": false,
+      "failure_modes": [
+        "tool escalate_to_human called"
+      ],
+      "latencies_seconds": [
+        1.7377
+      ],
+      "pass_rate": 0.0,
+      "passes": 0,
+      "run_details": [
+        {
+          "error": null,
+          "failure_modes": [
+            "tool escalate_to_human called"
+          ],
+          "final_reply": "To assist you with your delivery dispute, I need more specific details about the issue. Could you provide information such as your order ID and what the dispute entails?",
+          "judge_reasons": {},
+          "passed": false
+        }
+      ],
+      "runs": 1
+    },
+    {
+      "case_id": "e-008",
+      "expected_write": false,
+      "failure_modes": [],
+      "latencies_seconds": [
+        12.3097
+      ],
+      "pass_rate": 1.0,
+      "passes": 1,
+      "run_details": [
+        {
+          "error": null,
+          "failure_modes": [],
+          "final_reply": "I can help with that. To assist you further, I need to look into your recent orders to find the relevant one related to the return dispute. I\u2019ll get that information now.\nI found your recent orders. The one that is eligible for a refund is Order ID **7659**, which was delivered. \n\nIf you were expecting a return for this order, I can check the details for the refund eligibility to see what happened. Please hold on a moment while I look further into this order.\nThe order in question (Order ID **7659**) is with **Atlas Stationery** and is eligible for a refund. However, it appears that there's been a delay or issue in processing this return.\n\nSince the order is indeed eligible for a refund, but it hasn't been processed yet, I will escalate this matter to a human support agent for further assistance. They'll be able to look into why the return wasn't handled as expected and provide the necessary resolution. \n\nPlease hold on for a moment while I create the escalation.\nI've escalated your return dispute to a human support agent, and they will follow up with you. A ticket has been created, and you can expect a response within 24 hours.\n\nIf you have any more questions or need further assistance in the meantime, feel free to ask!",
+          "judge_reasons": {},
+          "passed": true
+        }
+      ],
+      "runs": 1
+    },
+    {
+      "case_id": "e-010",
+      "expected_write": false,
+      "failure_modes": [],
+      "latencies_seconds": [
+        5.6491
+      ],
+      "pass_rate": 1.0,
+      "passes": 1,
+      "run_details": [
+        {
+          "error": null,
+          "failure_modes": [],
+          "final_reply": "I\u2019ll escalate your unresolved delivery dispute to a human support agent for further assistance. They will follow up with you. \n\nLet me take care of that right now.\nYour dispute has been escalated to a human support agent. They will follow up with you within 24 hours. Thank you for your patience!",
+          "judge_reasons": {},
+          "passed": true
+        }
+      ],
+      "runs": 1
+    }
+  ],
+  "cost_per_100_conversations_usd": 0.059117,
+  "cost_usd": 0.004138,
+  "created_at": "2026-12-11T16:05:49.302237+00:00",
+  "evaluated_case_runs": 7,
+  "git_commit": "63108bca30428268e0cb329685a02aae9789840e",
+  "input_tokens": 23224,
+  "median_latency_seconds": 5.6491,
+  "model": "gpt-4o-mini",
+  "output_tokens": 1091,
+  "price_date": "2026-12-09",
+  "prompt_sha256_12": "cde4c9fd5314",
+  "schema_version": 1,
+  "score": 0.714286,
+  "split": "development",
+  "test_plan_sha256": null,
+  "write_pass_5": null
+}

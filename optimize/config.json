@@ -20,7 +20,13 @@
     },
     "gpt-4o-mini": {
       "input": 0.15,
-      "output": 0.6
+      "output": 0.6,
+      "cached_input": 0.075
+    },
+    "gpt-6-luna": {
+      "input": 0.1,
+      "output": 0.5,
+      "cached_input": 0.01
     }
   }
 }

@@ -1,0 +1,50 @@
+{
+  "model": "gpt-6-luna",
+  "reasoning_effort": "none",
+  "trace_id": "20fd2d751f3d322dc989be5e61d3cc82",
+  "prompt_sha256": "afb826b54a6f95e6fe80a65432daab30d0f3ed547050ff57c6951879476fe37a",
+  "oracle_path": "analysis/state/judges/unsupported_factual_claim-v1.json",
+  "oracle_prompt_sha256": "6ef33bec37e2820740ea0f0ca16520696e2a6b70ec33d25a94b2ed4b006d3138",
+  "max_completion_tokens": 1024,
+  "response": {
+    "id": "chatcmpl-EtzRUIoc9a9hTy0i5nYcOTl68KhNv",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"critique\":\"The assistant says there is no recent order for the named keyboard, but the list_my_orders result contains only numeric product IDs and does not map any ID to a product name. The list is not a product-name search, and the store/category lookup or product lookup was not performed. The assistant can report that it cannot identify the requested order from these results, but claiming none mention the product is unsupported.\",\"result\":\"Fail\",\"confidence\":0.99}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": [],
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1797012932,
+    "model": "gpt-6-luna",
+    "object": "chat.completion",
+    "moderation": null,
+    "service_tier": "default",
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 102,
+      "prompt_tokens": 7754,
+      "total_tokens": 7856,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens": 7751
+      }
+    }
+  }
+}

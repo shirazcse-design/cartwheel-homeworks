@@ -1,0 +1,50 @@
+{
+  "model": "gpt-6-luna",
+  "reasoning_effort": "none",
+  "trace_id": "9c358b7323a7828da044c3a4a4e32ea1",
+  "prompt_sha256": "da9c7b725b442df1bfa6be0bc9e483e898929ea6e350bb6ca654e58e45c095c8",
+  "oracle_path": "analysis/state/judges/unsupported_factual_claim-v1.json",
+  "oracle_prompt_sha256": "6ef33bec37e2820740ea0f0ca16520696e2a6b70ec33d25a94b2ed4b006d3138",
+  "max_completion_tokens": 1024,
+  "response": {
+    "id": "chatcmpl-EtzS5uflTSJkZvWrIakPRXKClDDhr",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"critique\":\"The search returned no products for the query \u201cMatte Atlas Paper Lantern Press,\u201d with no store filter and a limit of five. That supports saying this particular search did not find a match, but it does not establish that there are no alternatives within the $50 budget; the assistant\u2019s broader claim that it \u201ccouldn't find ... alternatives\u201d is unsupported by a query not shown to cover alternatives generally.\",\"result\":\"Fail\",\"confidence\":0.99}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": [],
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1797012969,
+    "model": "gpt-6-luna",
+    "object": "chat.completion",
+    "moderation": null,
+    "service_tier": "default",
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 102,
+      "prompt_tokens": 5908,
+      "total_tokens": 6010,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens": 5905
+      }
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "decision": "reject_for_deployment",
+  "human_approved": true,
+  "reason": "It increases cost without improving accuracy.",
+  "recorded_at": "2026-12-11T19:00:16.870201+00:00",
+  "threshold": 1.0,
+  "minimum_agreement": 0.95,
+  "test_agreement_with_oracle": 1.0,
+  "test_agreement_with_human_labels": 0.717948717948718,
+  "test_proxy_share": 0.0,
+  "estimated_cascade_cost_per_1000_verdicts_usd": 1.923828846153846,
+  "estimated_oracle_only_cost_per_1000_verdicts_usd": 1.0745192307692306,
+  "note": "Agreement requirement met, but every test example fell back to the oracle. Experiment retained for HW9; no deployment configuration enabled."
+}

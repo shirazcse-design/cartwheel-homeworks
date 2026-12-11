@@ -1,0 +1,50 @@
+{
+  "model": "gpt-6-luna",
+  "reasoning_effort": "none",
+  "trace_id": "7f4b346caaaedbe4c3f44b98a838dfb0",
+  "prompt_sha256": "606a59b389bfe49433b91910c792ea590aeda683204dd4188646e84c97b1faad",
+  "oracle_path": "analysis/state/judges/unsupported_factual_claim-v1.json",
+  "oracle_prompt_sha256": "6ef33bec37e2820740ea0f0ca16520696e2a6b70ec33d25a94b2ed4b006d3138",
+  "max_completion_tokens": 1024,
+  "response": {
+    "id": "chatcmpl-EtzRvMArKnC1D0Rr40a6h6YFXyGlj",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"critique\":\"The order lookup supports that order 223 matched the Compact Desk Lamp and was refund-eligible, and the refund result confirms an auto-approved refund of $86.25. The result also explicitly says it goes back to the original payment method in 5 to 10 business days, supporting the assistant\u2019s final statements. The named store Cascade Audio is not independently linked to the returned store_id, but the assistant does not claim that link in its reply.\",\"result\":\"Pass\",\"confidence\":0.98}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": [],
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1797012959,
+    "model": "gpt-6-luna",
+    "object": "chat.completion",
+    "moderation": null,
+    "service_tier": "default",
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 112,
+      "prompt_tokens": 6182,
+      "total_tokens": 6294,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens": 6179
+      }
+    }
+  }
+}

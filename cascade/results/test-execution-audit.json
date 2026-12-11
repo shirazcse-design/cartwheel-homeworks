@@ -1,0 +1,15 @@
+{
+  "approved_initial_calls": 39,
+  "initial_completed_responses": 35,
+  "initial_timed_out_requests": 1,
+  "initial_unstarted_examples": 3,
+  "approved_resume_calls": 4,
+  "resume_completed_responses": 4,
+  "total_request_attempts": 40,
+  "saved_unique_test_responses": 39,
+  "timeout_usage_and_billing": "Unknown: no API usage returned for the timed-out request. Result costs exclude that unknown charge.",
+  "threshold": 1.0,
+  "threshold_changed": false,
+  "new_oracle_calls": 0,
+  "agent_case_runs": 0
+}

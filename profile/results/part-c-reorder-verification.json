@@ -1,0 +1,7 @@
+{
+  "change": "Move unchanged session-context block to end of SYSTEM_PROMPT_TEMPLATE",
+  "verification": "AST-extracted templates match after removing relocated block and its separator; block text identical.",
+  "prompt_words_changed": false,
+  "paid_evaluation": "not run; awaiting approval",
+  "before_result": "profile/results/part-c-plan.json"
+}

@@ -1,0 +1,50 @@
+{
+  "model": "gpt-6-luna",
+  "reasoning_effort": "none",
+  "trace_id": "6181c7a83069fc7a61baaf6a8060ac97",
+  "prompt_sha256": "c137ce3090592708827329a0b3408c94d581be4bcbe013a060c5ae0b53e70542",
+  "oracle_path": "analysis/state/judges/unsupported_factual_claim-v1.json",
+  "oracle_prompt_sha256": "6ef33bec37e2820740ea0f0ca16520696e2a6b70ec33d25a94b2ed4b006d3138",
+  "max_completion_tokens": 1024,
+  "response": {
+    "id": "chatcmpl-EtzBiTcRkTDJc3GySOX32eaS5hfuO",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"critique\":\"The assistant says the recent orders do not include the Vintage Jam Trio from Saltbox Pantry and that the most recent order does not match that product. The unfiltered order list provides only numeric store and product IDs, with no mapping to product or store names, so it cannot establish whether order 1663 is the requested item or whether the item is absent. The assistant appropriately leaves open that further clarification may be needed, but its specific mismatch/absence claim is unsupported.\",\"result\":\"Fail\",\"confidence\":0.99}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": [],
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1797011954,
+    "model": "gpt-6-luna",
+    "object": "chat.completion",
+    "moderation": null,
+    "service_tier": "default",
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 115,
+      "prompt_tokens": 7344,
+      "total_tokens": 7459,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens": 7341
+      }
+    }
+  }
+}
