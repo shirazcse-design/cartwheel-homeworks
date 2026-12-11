@@ -17,7 +17,8 @@
       "development_runs": 7,
       "judge_calls": 0,
       "held_out_runs": 0,
-      "approval": "pending"
+      "approval": "approved and completed",
+      "result_file": "optimize/results/development-cache-before-gpt-4o-mini-20261211-094053.json"
     },
     "cache-after": {
       "development_runs": 7,
