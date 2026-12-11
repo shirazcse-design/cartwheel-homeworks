@@ -1,0 +1,31 @@
+{
+  "part": "C",
+  "model": "gpt-4o-mini",
+  "price_checked_date": "2026-12-11",
+  "price_source": "https://developers.openai.com/api/docs/models/gpt-4o-mini",
+  "prices_per_million_tokens_usd": {
+    "input": 0.15,
+    "cached_input": 0.075,
+    "output": 0.6
+  },
+  "pricing_note": "Original HW8 price_date retained. Existing input/output rates verified unchanged; cached_input added for HW9. Old saved results remain untouched and had no discounted cached price configured. Compare Part C before/after under the same discount basis; use explicit offline repricing if comparing older cost estimates.",
+  "before": "Current accepted HW8 prompt order; user-specific session context near top.",
+  "after": "Move session context to end without changing any wording or tool definitions.",
+  "hypothesis": "Longer shared request prefix may increase cached_fraction and lower billed cost; cache hits are not guaranteed.",
+  "evaluation_plan": {
+    "cache-before": {
+      "development_runs": 7,
+      "judge_calls": 0,
+      "held_out_runs": 0,
+      "approval": "pending"
+    },
+    "cache-after": {
+      "development_runs": 7,
+      "judge_calls": 0,
+      "held_out_runs": 0,
+      "approval": "pending; requires separate approval after prompt reorder"
+    }
+  },
+  "keep_rule": "Human decides whether to keep new order if development score did not drop. Report cached fraction, cost and latency even if cached tokens are zero.",
+  "prompt_changed": false
+}
